@@ -1,945 +1,1972 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" prefix="og: https://ogp.me/ns#">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https:; frame-src https://www.google.com; object-src 'none'; base-uri 'self'">
-<title>GXR Prime Ai — Asisten AI Premium Buatan Indonesia</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
-<!-- ===== SEO META (Dioptimalkan untuk Long-Tail & AI Search) ===== -->
-<meta name="description" content="GXR Prime Ai adalah asisten AI premium gratis buatan Indonesia karya M Giska Ramadhan & Rizki Dimas O. Alternatif AI Gemini dengan 4 mode (Flash, Pro, Critical, Explorer), analisis gambar, dan keamanan tingkat lanjut.">
-<meta name="keywords" content="GXR Prime Ai, Giska AI, Gizkha Ramadhan, M Giska Ramadhan, Rizki Dimas O, asisten AI Indonesia, alternatif AI Gemini gratis, chatbot AI siswa Temanggung, AI multi-mode, RRE Engine, Llama 3.3 Indonesia">
-<meta name="author" content="M Giska Ramadhan & Rizki Dimas O">
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-<meta name="theme-color" content="#09080f">
-<meta name="color-scheme" content="dark light">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="canonical" href="https://www.gxrprime.web.id">
-<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+    <title>GXR Prime Base</title>
+    <meta name="title" content="GXR Prime Ai ">
+    <meta name="description" content="GXR Prime Ai adalah asisten AI premium gratis buatan Indonesia oleh M Giska Ramadhan & Rizki Dimas O. Mendukung multi-mode Flash, Pro, Critical, Explorer, unggah gambar & file, riwayat obrolan, mode gelap/terang, dan keamanan berlapis. Platform AI terbaik untuk pelajar, developer, dan profesional Indonesia.">
+    <meta name="keywords" content="GXR Prime Ai, AI Indonesia, asisten AI gratis, kecerdasan buatan Indonesia, M Giska Ramadhan, Rizki Dimas O, AI chatbot Indonesia, platform AI premium gratis, multi-mode AI, Flash AI, Pro AI, Critical AI, Explorer AI, AI untuk pelajar, AI untuk developer, AI Temanggung, GXR Prime, AI Engineer Indonesia, Fullstack Developer Indonesia, AI dengan keamanan berlapis, AI unggah gambar, AI unggah file, riwayat obrolan AI, mode gelap AI, AI multi-mode, chatbot pintar Indonesia, AI gratis tanpa batas, AI buatan anak Indonesia, startup AI Indonesia, teknologi AI Indonesia, artificial intelligence Indonesia, machine learning Indonesia, deep learning Indonesia, NLP Indonesia, natural language processing Indonesia, AI assistant, AI premium, AI cepat, AI cerdas, AI aman, AI terpercaya, GXR, GXR Prime V7, Provus 4, AI chat Indonesia, solusi AI Indonesia, produk digital Indonesia, web developer Indonesia, AI engineer muda, developer muda Indonesia, teknologi pelajar Indonesia, inovasi AI Indonesia">
+    <meta name="author" content="M Giska Ramadhan & Rizki Dimas O">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow">
+    <meta name="language" content="Indonesian">
+    <meta name="rating" content="general">
+    <meta name="distribution" content="global">
+    <link rel="canonical" href="https://gxrprimeai.com/">
 
-<!-- ===== Open Graph ===== -->
-<meta property="og:type" content="website">
-<meta property="og:title" content="GXR Prime Ai — Asisten AI Premium Buatan Indonesia">
-<meta property="og:description" content="Asisten AI cerdas buatan M Giska Ramadhan & Rizki Dimas O. Multi-mode, unggah gambar/file, riwayat obrolan, dan alternatif AI Gemini yang ringan.">
-<meta property="og:url" content="https://www.gxrprime.web.id">
-<meta property="og:site_name" content="GXR Prime Ai">
-<meta property="og:locale" content="id_ID">
-<meta property="og:image" content="https://i.supaimg.com/a3ae0df3-e811-4431-9ebd-7da3eb10d395/b9098427-9f25-435e-bc02-9dec4324b1aa.png">
-<meta property="og:image:width" content="512">
-<meta property="og:image:height" content="512">
-<meta property="og:image:alt" content="Logo GXR Prime Ai">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gxrprimeai.com/">
+    <meta property="og:title" content="GXR Prime Ai — Asisten AI Premium Indonesia">
+    <meta property="og:description" content="Asisten AI premium gratis buatan Indonesia. Multi-mode, aman, cepat, dan cerdas.">
+    <meta property="og:image" content="https://i.supaimg.com/a3ae0df3-e811-4431-9ebd-7da3eb10d395/e5010adb-31a2-4ad5-a679-9bdd4969203e.jpg">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="GXR Prime Ai">
 
-<!-- ===== Twitter Card ===== -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="GXR Prime Ai">
-<meta name="twitter:description" content="Asisten AI premium berbahasa Indonesia. Multi-mode, unggah gambar/file, keamanan berlapis. Karya M Giska Ramadhan & Rizki Dimas O.">
-<meta name="twitter:image" content="https://i.supaimg.com/a3ae0df3-e811-4431-9ebd-7da3eb10d395/b9098427-9f25-435e-bc02-9dec4324b1aa.png">
-<meta name="twitter:site" content="@gxrprime">
-<meta name="twitter:creator" content="@gxrprime">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="GXR Prime Ai — Asisten AI Premium Indonesia">
+    <meta name="twitter:description" content="Asisten AI premium gratis buatan Indonesia oleh M Giska Ramadhan & Rizki Dimas O.">
+    <meta name="twitter:image" content="https://i.supaimg.com/a3ae0df3-e811-4431-9ebd-7da3eb10d395/e5010adb-31a2-4ad5-a679-9bdd4969203e.jpg">
 
-<!-- ===== Structured Data JSON-LD (Diperkaya untuk AI Search / Google SGE) ===== -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>G</text></svg>">
+
+    <script type="application/ld+json">
     {
-      "@type": "WebApplication",
-      "@id": "https://www.gxrprime.web.id/#app",
-      "name": "GXR Prime Ai",
-      "url": "https://www.gxrprime.web.id",
-      "description": "Asisten AI premium yang cerdas, cepat, gratis, multi-mode, dengan dukungan unggah gambar dan file serta keamanan tingkat lanjut. Dikembangkan di Temanggung, Jawa Tengah.",
-      "applicationCategory": "ArtificialIntelligenceApplication",
-      "operatingSystem": "Web, Android, iOS",
-      "browserRequirements": "Membutuhkan JavaScript",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "IDR" },
-      "author": [
-        { "@id": "https://www.gxrprime.web.id/#giska" },
-        { "@id": "https://www.gxrprime.web.id/#rizki" }
-      ]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://www.gxrprime.web.id/#giska",
-      "name": "M Giska Ramadhan",
-      "alternateName": ["Giska AI", "Gizkha Ramadhan", "Giska Ramadhan", "Giska Temanggung"],
-      "givenName": "Giska",
-      "familyName": "Ramadhan",
-      "jobTitle": "Co-Founder & AI Engineer",
-      "description": "M Giska Ramadhan (sering juga dikenal sebagai Giska AI atau Gizkha Ramadhan) adalah Co-Founder dan AI Engineer GXR Prime Ai. Siswa berprestasi kelas XII-1 IPA Murni di SMA N 1 Parakan, Kabupaten Temanggung, Jawa Tengah, yang merancang arsitektur AI dan prompt engineering.",
-      "alumniOf": {
-        "@type": "EducationalOrganization",
-        "name": "SMA N 1 Parakan",
-        "address": { "@type": "PostalAddress", "addressLocality": "Parakan", "addressRegion": "Jawa Tengah", "addressCountry": "ID" }
-      },
-      "affiliation": { "@type": "Organization", "name": "GXR Prime Ai" },
-      "nationality": "Indonesia",
-      "knowsAbout": ["Artificial Intelligence", "Machine Learning", "Prompt Engineering", "Chatbot Development", "Python", "AI Engineering", "Natural Language Processing", "Model Evaluation"]
-    },
-    {
-      "@type": "Person",
-      "@id": "https://www.gxrprime.web.id/#rizki",
-      "name": "Rizki Dimas O",
-      "givenName": "Rizki Dimas",
-      "familyName": "O",
-      "jobTitle": "Co-Founder & Fullstack Developer",
-      "description": "Rizki Dimas O adalah Co-Founder dan Fullstack Developer GXR Prime Ai, siswa berbakat dari SMK Negeri 1 Temanggung, Jawa Tengah, yang bertanggung jawab atas arsitektur frontend, backend, dan keamanan web.",
-      "alumniOf": {
-        "@type": "EducationalOrganization",
-        "name": "SMK Negeri 1 Temanggung",
-        "address": { "@type": "PostalAddress", "addressLocality": "Temanggung", "addressRegion": "Jawa Tengah", "addressCountry": "ID" }
-      },
-      "affiliation": { "@type": "Organization", "name": "GXR Prime Ai" },
-      "nationality": "Indonesia",
-      "knowsAbout": ["Fullstack Development", "JavaScript", "Web Development", "Backend Engineering", "Frontend Engineering", "Web Security", "Cloud Infrastructure", "Performance Optimization"]
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://www.gxrprime.web.id/#org",
-      "name": "GXR Prime Ai",
-      "url": "https://www.gxrprime.web.id",
-      "founder": [
-        { "@id": "https://www.gxrprime.web.id/#giska" },
-        { "@id": "https://www.gxrprime.web.id/#rizki" }
-      ],
-      "foundingDate": "2024",
-      "description": "GXR Prime Ai adalah proyek asisten AI premium yang dikembangkan oleh dua pengembang muda Indonesia dari Temanggung, Jawa Tengah.",
-      "slogan": "Asisten AI premium yang cerdas, cepat, dan gratis."
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://www.gxrprime.web.id/#faq",
-      "mainEntity": [
-        { 
-          "@type": "Question", 
-          "name": "Siapa itu Giska AI atau M Giska Ramadhan?", 
-          "acceptedAnswer": { 
-            "@type": "Answer", 
-            "text": "M Giska Ramadhan (sering juga dicari dengan kata kunci Giska AI, Gizkha Ramadhan, atau Giska Temanggung) adalah Co-Founder dan AI Engineer di balik GXR Prime Ai. Ia adalah siswa kelas XII-1 IPA Murni di SMA N 1 Parakan, Kabupaten Temanggung, yang merancang arsitektur kecerdasan buatan aplikasi ini." 
-          } 
-        },
-        { 
-          "@type": "Question", 
-          "name": "Apa perbedaan GXR Prime Ai dengan AI Gemini atau ChatGPT?", 
-          "acceptedAnswer": { 
-            "@type": "Answer", 
-            "text": "Berbeda dengan AI Gemini atau ChatGPT yang bersifat umum dan berat, GXR Prime Ai dioptimalkan khusus sebagai alternatif AI ringan untuk pengguna Indonesia. GXR Prime menawarkan 4 mode khusus (Flash, Pro, Critical, Explorer), deteksi konteks bahasa Indonesia yang lebih baik, serta fitur unggah gambar dan file dengan privasi yang lebih terkontrol, semuanya gratis." 
-          } 
-        },
-        { 
-          "@type": "Question", 
-          "name": "Apakah GXR Prime Ai gratis digunakan?", 
-          "acceptedAnswer": { 
-            "@type": "Answer", 
-            "text": "Ya, GXR Prime Ai 100% gratis digunakan. Pengguna dapat memakai mode tamu atau mendaftar akun tanpa biaya berlangganan apapun." 
-          } 
-        }
-      ]
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "GXR Prime Ai",
+        "applicationCategory": "ArtificialIntelligence",
+        "operatingSystem": "Web",
+        "description": "GXR Prime Ai adalah asisten AI premium gratis buatan Indonesia yang mendukung multi-mode, unggah gambar dan file, riwayat obrolan, mode gelap/terang, serta keamanan berlapis.",
+        "author": [
+            {"@type": "Person", "name": "M Giska Ramadhan", "jobTitle": "Co-Founder & AI Engineer"},
+            {"@type": "Person", "name": "Rizki Dimas O", "jobTitle": "Co-Founder & Fullstack Developer"}
+        ],
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "IDR"},
+        "featureList": "Multi-mode AI (Flash, Pro, Critical, Explorer), Unggah Gambar, Unggah File, Riwayat Obrolan, Mode Gelap/Terang, Keamanan Berlapis",
+        "countryOfOrigin": "ID",
+        "softwareVersion": "V7 Provus 4"
     }
-  ]
-}
-</script>
+    </script>
 
-<link rel="icon" type="image/png" sizes="32x32" href="https://i.supaimg.com/a3ae0df3-e811-4431-9ebd-7da3eb10d395/b9098427-9f25-435e-bc02-9dec4324b1aa.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Orbitron:wght@700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<script src="https://www.google.com/recaptcha/api.js" async defer></script>
-<style>
-:root{--bg:#09080f;--bg2:#12111b;--bg3:#1a1925;--bg4:#262534;--text:#ece9f7;--text2:#a6a3bd;--text3:#706d89;--bd:rgba(255,255,255,.07);--bd2:rgba(255,255,255,.15);--ac:#7c6cff;--ac2:#c04bff;--acl:rgba(124,108,255,.15);--acg:rgba(124,108,255,.3);--acs:rgba(124,108,255,.08);--green:#22c55e;--red:#ef4444;--grad:linear-gradient(135deg,var(--ac),var(--ac2));--glass:rgba(18,17,27,.78);--veil:rgba(9,8,15,.86);--overlay:rgba(0,0,0,.62);--shadow:0 14px 44px rgba(0,0,0,.5);--hex:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100'%3E%3Cpath d='M28 66L0 50V16L28 0l28 16v34L28 66v34' fill='none' stroke='%23fff' stroke-opacity='.045'/%3E%3C/svg%3E");--safe:env(safe-area-inset-bottom,0px);color-scheme:dark}
-:root[data-theme=light]{--bg:#f6f4fc;--bg2:#fff;--bg3:#eeebf8;--bg4:#e1ddf0;--text:#18162b;--text2:#54516f;--text3:#8784a2;--bd:rgba(30,20,80,.09);--bd2:rgba(30,20,80,.17);--ac:#5b4bea;--ac2:#a63ad6;--acl:rgba(91,75,234,.1);--acg:rgba(91,75,234,.22);--acs:rgba(91,75,234,.06);--glass:rgba(255,255,255,.82);--veil:rgba(246,244,252,.88);--overlay:rgba(20,16,50,.35);--shadow:0 14px 38px rgba(50,40,110,.16);--pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100'%3E%3Cpath d='M28 66L0 50V16L28 0l28 16v34L28 66v34' fill='none' stroke='%23301e78' stroke-opacity='.06'/%3E%3C/svg%3E");color-scheme:light}
-*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{height:100%;overflow:hidden}
-body{position:fixed;inset:0;width:100%;background-color:var(--bg);background-image:var(--pat);color:var(--text);font:400 15px/1.55 'Plus Jakarta Sans','Segoe UI Variable','Segoe UI',system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;transition:background-color .4s,color .4s;touch-action:manipulation}
-@media(hover:hover) and (pointer:fine){
-::-webkit-scrollbar{width:10px;height:10px}
-::-webkit-scrollbar-track{background:transparent}
-::-webkit-scrollbar-thumb{background:var(--bg4);border:2px solid var(--bg);border-radius:10px}
-::-webkit-scrollbar-thumb:hover{background:var(--ac)}
-}
-button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
-button:disabled{opacity:.45;cursor:not-allowed}
-:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
-.app{position:relative;z-index:1;height:var(--app-h,100dvh);display:flex;flex-direction:column}
-.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.logo{position:relative;flex:none;width:var(--s,40px);height:var(--s,40px)}
-.hex,.hx{position:absolute;clip-path:var(--hex)}
-.hex{inset:0;background:var(--grad)}
-.hx{inset:var(--b,3px);background:var(--bg2);display:grid;place-items:center}
-.hx span{font-family:Orbitron,monospace;font-weight:900;font-size:calc(var(--s,40px)*.27);letter-spacing:1px;background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.hdr .hex,.wc .hex,.empty .hex{animation:spin 10s linear infinite}
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {"@type": "Question", "name": "Siapa pencipta GXR Prime Ai?", "acceptedAnswer": {"@type": "Answer", "text": "GXR Prime Ai dikembangkan oleh M Giska Ramadhan (Co-Founder & AI Engineer) dan Rizki Dimas O (Co-Founder & Fullstack Developer)."}},
+            {"@type": "Question", "name": "Apakah GXR Prime Ai gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ya, GXR Prime Ai 100% gratis digunakan tanpa biaya apapun."}},
+            {"@type": "Question", "name": "Apa saja mode yang tersedia di GXR Prime Ai?", "acceptedAnswer": {"@type": "Answer", "text": "GXR Prime Ai memiliki 4 mode: Flash, Pro, Critical, dan Explorer."}},
+            {"@type": "Question", "name": "Fitur apa saja yang dimiliki GXR Prime Ai?", "acceptedAnswer": {"@type": "Answer", "text": "Multi-mode AI, unggah gambar, unggah file, riwayat obrolan, mode gelap/terang, keamanan berlapis, dan antarmuka modern yang responsif."}},
+            {"@type": "Question", "name": "Dari mana GXR Prime Ai berasal?", "acceptedAnswer": {"@type": "Answer", "text": "GXR Prime Ai berasal dari Kabupaten Temanggung, Jawa Tengah, Indonesia."}}
+        ]
+    }
+    </script>
 
-/* ===== SPLASH ===== */
-.splash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#09080f;--bg2:#0b0a14;transition:opacity .6s ease,visibility .6s ease}
-.splash.hidden{opacity:0;visibility:hidden;pointer-events:none}
-.sw{--s:clamp(90px,16vw,300px);--b:clamp(4px,0.5vw,9px);animation:float 2.5s ease-in-out infinite}
-.splash .sw .hx span{font-size:clamp(24px,4.5vw,84px) !important;letter-spacing:clamp(1px,0.25vw,4px)}
-.ring{position:absolute;inset:calc(var(--s) * -0.13);border-radius:50%;border:clamp(2px,0.28vw,5px) solid transparent;border-top-color:var(--ac);border-bottom-color:var(--ac2);opacity:.55;animation:spin 2s linear infinite;filter:drop-shadow(0 0 8px var(--acg))}
-.splash .hex{animation:hexIn 1.6s cubic-bezier(.4,0,.2,1) forwards}
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "GXR Prime Ai",
+        "url": "https://gxrprimeai.com/",
+        "inLanguage": "id-ID"
+    }
+    </script>
 
-/* ===== HEADER / MODES / CHAT ===== */
-.hdr{display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--glass);backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid var(--bd);flex:none;z-index:40;min-height:60px}
-.ttl{min-width:0;flex:1}
-.ttl h1{display:flex;align-items:center;gap:7px;line-height:1.2}
-.ttl b{font:700 .95rem Orbitron,monospace;letter-spacing:.3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.dot{width:8px;height:8px;flex:none;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px rgba(34,197,94,.18);animation:pulse 2s infinite;transition:background .3s,box-shadow .3s}
-.dot.offline{background:var(--red);box-shadow:0 0 0 3px rgba(239,68,68,.18);animation:none}
-.ttl p{font-size:.66rem;color:var(--text3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
-.acts{display:flex;gap:5px;flex:none}
-.ib{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;color:var(--text2);background:var(--bg3);border:1px solid var(--bd);transition:color .25s,background .25s,border-color .25s}
-.ib:hover{color:var(--ac);background:var(--acl);border-color:var(--acg)}
-.ib:active{transform:scale(.94)}
-.ic{width:20px;height:20px}
-.modes{display:flex;gap:6px;padding:8px 14px;overflow-x:auto;scrollbar-width:none;flex:none;background:var(--glass);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--bd);z-index:35}
-.modes::-webkit-scrollbar{display:none}
-.chip{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;font-size:.8rem;font-weight:600;color:var(--text2);background:var(--bg3);border:1.5px solid transparent;transition:.3s;flex:none;white-space:nowrap}
-.chip:first-child{margin-left:auto}.chip:last-child{margin-right:auto}
-.chip:hover{background:var(--acs);color:var(--text)}
-.chip .ic{width:16px;height:16px;transition:transform .3s}
-.chip.active{background:var(--acl);color:var(--ac);border-color:var(--ac);box-shadow:0 0 14px var(--acg)}
-.chip.active .ic{transform:scale(1.1) rotate(-8deg)}
-.stage{position:relative;flex:1;min-height:0}
-.chat{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;padding:15px 12px 12px;display:flex;flex-direction:column;gap:15px;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
-.chat>*{flex:none}
-.down{position:absolute;left:50%;bottom:10px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--ac);background:var(--glass);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1.5px solid var(--ac);box-shadow:0 6px 18px var(--acg);opacity:0;visibility:hidden;transform:translate(-50%,14px);transition:.35s cubic-bezier(.4,0,.2,1);z-index:20}
-.down.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
-.down:hover{background:var(--ac);color:#fff}
-.msg{display:flex;gap:9px;animation:slide .35s ease}
-.msg.user{flex-direction:row-reverse}
-.av{width:32px;height:32px;flex:none;display:grid;place-items:center;font-size:.66rem;font-weight:700;margin-top:2px}
-.ai .av{position:relative;clip-path:var(--hex);background:var(--grad);color:var(--ac)}
-.ai .av::before{content:"";position:absolute;inset:2px;background:var(--bg);clip-path:var(--hex)}
-.ai .av span{position:relative;font-size:.6rem}
-.user .av{border-radius:50%;background:var(--bg4);color:var(--text2);border:1px solid var(--bd2)}
-.mb{min-width:0;display:flex;flex-direction:column;gap:5px;max-width:calc(100% - 42px)}
-.ai .mb{flex:1}
-.user .mb{align-items:flex-end}
-.ub{background:var(--grad);color:#fff;padding:11px 15px;border-radius:16px 16px 4px 16px;white-space:pre-wrap;overflow-wrap:anywhere;box-shadow:0 4px 14px var(--acg);font-size:.95rem;line-height:1.55}
-.atts{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}
-.atts img{width:64px;height:64px;object-fit:cover;border-radius:10px;border:1px solid var(--bd2)}
-.fchip{max-width:170px;padding:6px 10px;border-radius:8px;background:var(--bg3);border:1px solid var(--bd2);font-size:.72rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.ai-text{overflow-wrap:anywhere;padding:1px 0;line-height:1.7;max-width:100%;font-size:.95rem}
-.ai-text.err{color:var(--red)}
-.ai-text>*+*,.raw>*+*{margin-top:.7em}
-.ai-text h1,.ai-text h2,.ai-text h3,.ai-text h4{color:var(--ac);line-height:1.35;margin-top:1em}
-.ai-text h1{font-size:1.28rem}.ai-text h2{font-size:1.15rem}.ai-text h3{font-size:1.04rem}.ai-text h4{font-size:.96rem}
-.ai-text b,.ai-text strong{color:var(--ac);font-weight:700}
-.ai-text a{color:var(--ac);text-underline-offset:3px}
-.ai-text ul,.ai-text ol{padding-left:1.35em}.ai-text li+li{margin-top:.3em}
-.ai-text code{font:.86em 'JetBrains Mono',monospace;background:var(--bg3);color:var(--ac);padding:.15em .4em;border-radius:5px;border:1px solid var(--bd)}
-.ai-text pre{background:var(--bg3);border:1px solid var(--bd);border-radius:11px;padding:12px;overflow-x:auto;font-size:.84rem}
-.ai-text pre code{background:none;border:0;padding:0;color:var(--text);font-size:.88em}
-.ai-text blockquote{border-left:3px solid var(--ac);background:var(--acs);color:var(--text2);padding:.5em .85em;border-radius:0 8px 8px 0;font-style:italic}
-.ai-text hr{border:0;border-top:1px solid var(--bd2)}
-.ai-text table{border-collapse:collapse;display:block;overflow-x:auto;font-size:.84rem}.ai-text th,.ai-text td{border:1px solid var(--bd2);padding:6px 9px}
-.raw{white-space:pre-line}
-.mf{display:flex;align-items:center;gap:8px;font-size:.68rem;color:var(--text3)}
-.cp{padding:5px 11px;border-radius:7px;font-size:.7rem;font-weight:500;color:var(--text2);background:var(--bg3);border:1px solid var(--bd);transition:.25s}
-.cp:hover{color:var(--ac);border-color:var(--acg);background:var(--acl)}
-.cp.ok{background:var(--green);border-color:var(--green);color:#fff}
-.err+.mf .cp{display:none}
-.think{display:inline-flex;align-items:center;gap:10px;padding:11px 15px;background:var(--bg3);border:1px solid var(--bd);border-radius:14px 14px 14px 4px;animation:fade .3s}
-.dots{display:flex;gap:5px}
-.dots i{width:8px;height:9px;clip-path:var(--hex);background:var(--ac);animation:bounce 1.2s infinite ease-in-out}
-.dots i:nth-child(2){animation-delay:.15s;background:var(--ac2)}.dots i:nth-child(3){animation-delay:.3s}
-.tt{font-size:.82rem;font-weight:500;color:var(--text2);animation:blink 1.2s infinite ease-in-out}
-.empty{margin:auto;text-align:center;max-width:540px;padding:8px;animation:fade .6s}
-.empty .logo{--s:66px;--b:5px;margin:0 auto 18px;animation:float 3s ease-in-out infinite}
-.empty h2{font-size:1.4rem;font-weight:800;letter-spacing:-.01em;line-height:1.3}
-.empty p{color:var(--text2);margin:6px 0 20px;font-size:.9rem}
-.ideas{display:grid;grid-template-columns:1fr;gap:9px}
-.idea{text-align:left;padding:13px 15px;border-radius:13px;background:var(--glass);border:1px solid var(--bd);font-size:.88rem;line-height:1.5;color:var(--text2);transition:border-color .25s,color .25s}
-.idea:hover{border-color:var(--ac);color:var(--text)}
-.comp{flex:none;padding:7px 11px 5px;z-index:40}
-.box{max-width:860px;margin:0 auto;background:var(--glass);backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%);border:1px solid var(--bd2);border-radius:20px;box-shadow:var(--shadow);transition:border-color .3s,box-shadow .3s}
-.box:focus-within{border-color:var(--ac);box-shadow:0 0 0 3px var(--acs),var(--shadow)}
-.prev{display:none;gap:7px;padding:10px 12px 0;overflow-x:auto}.prev.has{display:flex}
-.pv{position:relative;width:54px;height:54px;flex:none;border-radius:10px;overflow:hidden;background:var(--bg3);border:1px solid var(--bd2);display:grid;place-items:center;font-size:.6rem;font-weight:700;color:var(--text2)}
-.pv img{width:100%;height:100%;object-fit:cover}
-.pv button{position:absolute;top:2px;right:2px;width:19px;height:19px;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;font-size:.56rem;display:grid;place-items:center}
-.row{display:flex;align-items:flex-end;gap:2px;padding:4px}
-.row textarea{flex:1;min-width:0;background:none;border:0;outline:0;resize:none;color:var(--text);font:inherit;font-size:1.02rem;line-height:1.5;padding:10px 4px;max-height:130px}
-.row textarea::placeholder{color:var(--text3)}
-.row .ib{background:none;border:0;width:42px;height:44px;border-radius:8px}
-.row .ib .ic{width:22px;height:22px}
-.send{width:44px;height:46px;flex:none;display:grid;place-items:center;clip-path:var(--hex);background:var(--grad);color:#fff;transition:filter .25s,transform .2s}
-.send:hover{filter:brightness(1.12)}.send:active{transform:scale(.92)}
-.send.stop{background:var(--red)}
-.send .ic{width:22px;height:22px}
-footer{flex:none;text-align:center;font-size:.66rem;letter-spacing:.3px;color:var(--text3);padding:0 6px calc(6px + var(--safe));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ov{position:fixed;inset:0;z-index:1800;display:grid;place-items:center;padding:12px;background:var(--overlay);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:.3s}
-.ov.show{opacity:1;visibility:visible}
-#auth{z-index:2100}#hOver{z-index:1499}
-.card{position:relative;width:100%;max-width:420px;max-height:90vh;overflow:auto;text-align:center;background:var(--bg2);border:1px solid var(--bd2);border-radius:20px;padding:24px 20px;box-shadow:var(--shadow);transform:translateY(14px) scale(.97);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.ov.show .card{transform:none}
-.card h2,.card h3{font-size:1.3rem;font-weight:800}
-.gt{font-family:Orbitron,sans-serif;background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.sub{color:var(--text2);margin:3px 0 12px;font-size:.88rem}
-.devs{display:grid;grid-template-columns:1fr;gap:10px;margin:12px 0}
-.dev{background:var(--bg3);border:1px solid var(--bd);border-radius:12px;padding:14px 12px}
-.dev img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--ac);margin-bottom:8px}
-.dn{font-weight:700;font-size:.95rem}.dr{font-size:.78rem;color:var(--text3);line-height:1.4}
-.b1,.b2{padding:12px 20px;border-radius:11px;font-weight:600;font-size:.92rem;transition:.3s}
-.b1{background:var(--grad);color:#fff;box-shadow:0 6px 18px var(--acg)}.b1:hover{filter:brightness(1.1)}
-.b2{border:1px solid var(--bd2)}.b2:hover{border-color:var(--ac);color:var(--ac);background:var(--acl)}
-.full{width:100%}
-.x{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;background:var(--bg3);border:1px solid var(--bd);color:var(--text2);font-size:.86rem}
-.x:hover{color:var(--ac);border-color:var(--ac)}
-.tabs{display:flex;gap:4px;background:var(--bg3);padding:4px;border-radius:11px;margin:14px 0}
-.tab{flex:1;padding:10px;border-radius:8px;font-weight:600;color:var(--text2);transition:.3s;font-size:.88rem}
-.tab.active{background:var(--ac);color:#fff;box-shadow:0 4px 12px var(--acg)}
-.card input{width:100%;padding:13px 15px;margin-bottom:11px;background:var(--bg3);border:1.5px solid var(--bd);border-radius:10px;color:var(--text);font:inherit;font-size:1rem;outline:0;transition:.3s}
-.card input:focus{border-color:var(--ac);box-shadow:0 0 0 3px var(--acs)}
-.link{margin-top:9px;color:var(--ac);font-size:.84rem;text-decoration:underline}
-.rbox{display:none;margin-top:12px;font-size:.84rem;color:var(--text2)}.rbox.show{display:block}.rbox p{margin-bottom:8px}
-.amsg{min-height:18px;margin-top:10px;font-size:.84rem;overflow-wrap:anywhere}.amsg.bad{color:var(--red)}.amsg.ok{color:var(--green)}
-.captcha-wrap{display:flex;justify-content:center;margin-bottom:12px;min-height:80px;transform:scale(.96);transform-origin:center}
-.welcome{position:fixed;inset:0;z-index:2000;display:grid;place-items:center;padding:20px;background:var(--veil);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:opacity .4s,visibility .4s}
-.welcome.hidden{opacity:0;visibility:hidden;pointer-events:none}
-.wc{text-align:center;max-width:360px;width:100%}
-.wc .logo{--s:76px;--b:5px;margin:0 auto 20px;animation:float 3s ease-in-out infinite}
-.wc h2{font-size:1.5rem;font-weight:800;line-height:1.25}
-.wc h2 span{display:block;font-size:1.65rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.wc p{color:var(--text2);margin:8px 0 24px;font-size:.92rem}
-.btns{display:flex;flex-direction:column;gap:10px}
-.side{position:fixed;top:0;right:0;bottom:0;width:100%;max-width:380px;z-index:1500;display:flex;flex-direction:column;background:var(--bg2);border-left:1px solid var(--bd2);box-shadow:var(--shadow);visibility:hidden;transform:translateX(105%);transition:transform .35s cubic-bezier(.4,0,.2,1),visibility .35s}
-.side.open{visibility:visible;transform:none}
-.sh{display:flex;justify-content:space-between;align-items:center;padding:14px;border-bottom:1px solid var(--bd)}
-.sh h3{font-size:1.1rem;font-weight:700}
-.sh .x{position:static}
-.su{padding:10px 14px;border-bottom:1px solid var(--bd)}
-.su .b1{width:100%;padding:11px;font-size:.86rem}
-.ui{display:flex;align-items:center;gap:9px;padding:8px;background:var(--bg3);border-radius:10px}
-.ua{width:36px;height:36px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.82rem;flex:none}
-.ue{flex:1;font-size:.82rem;color:var(--text2);overflow-wrap:anywhere}
-.out{font-size:.76rem;color:var(--text3);padding:4px 8px;border-radius:5px}.out:hover{color:var(--red);background:rgba(239,68,68,.1)}
-.sl{flex:1;overflow-y:auto;padding:10px}
-.hi{background:var(--bg3);border:1px solid transparent;border-radius:11px;padding:12px;margin-bottom:8px;cursor:pointer;transition:border-color .25s,background .25s}
-.hi:hover{border-color:var(--acg);background:var(--acs)}.hi.active{border-color:var(--ac);background:var(--acl)}
-.ht{font-weight:600;font-size:.92rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.hv{font-size:.8rem;color:var(--text2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.hm{display:flex;justify-content:space-between;align-items:center;margin-top:7px;font-size:.72rem;color:var(--ac)}
-.del{padding:5px 11px;border-radius:6px;font-size:.74rem;font-weight:600;color:var(--ac);background:var(--acl);border:1px solid var(--acg)}
-.del:hover{background:var(--ac);color:#fff}
-.none{text-align:center;padding:26px;color:var(--text3);font-size:.84rem}
-.sf{display:flex;flex-direction:column;gap:7px;padding:12px 14px calc(12px + var(--safe));border-top:1px solid var(--bd)}
-.sf .b1,.sf .b2{padding:11px;font-size:.86rem}
-.toast{position:fixed;left:50%;bottom:calc(96px + var(--safe));z-index:3000;max-width:calc(100vw - 32px);padding:11px 16px;border-radius:11px;background:var(--bg4);color:var(--text);border:1px solid var(--bd2);font-size:.86rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transform:translate(-50%,16px);transition:.35s;text-align:center}
-.toast.show{opacity:1;transform:translate(-50%,0)}.toast.ok{border-color:var(--green)}
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/inter@latest/index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/fontsource/css/instrument-serif@latest/index.css">
 
-/* ===== SEO CONTEXT SECTION (Aman dari penalty Google, tapi kaya kata kunci) ===== */
-.seo-context {
-  margin-top: 20px;
-  padding-top: 16px;
-  border-top: 1px solid var(--bd);
-  text-align: left;
-}
-.seo-context h4 {
-  font-size: 0.85rem;
-  color: var(--text2);
-  margin-bottom: 8px;
-  font-weight: 600;
-}
-.seo-context p {
-  font-size: 0.75rem;
-  line-height: 1.6;
-  color: var(--text3);
-  margin-bottom: 8px;
-}
-.seo-context strong {
-  color: var(--text2);
-}
+    <style>
+        :root {
+            --bg: #0a0a0a;
+            --bg-elevated: #111111;
+            --bg-card: #141414;
+            --bg-hover: #1a1a1a;
+            --border: #1f1f1f;
+            --border-light: #2a2a2a;
+            --text: #ededed;
+            --text-muted: #888888;
+            --text-dim: #666666;
+            --accent: #ffffff;
+            --accent-soft: rgba(255, 255, 255, 0.08);
+            --sidebar-width: 260px;
+            --watermark-color: rgba(255, 255, 255, 0.025);
+        }
 
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes hexIn{0%{transform:rotate(0) scale(0);opacity:0}50%{transform:rotate(180deg) scale(1.08);opacity:1}100%{transform:rotate(360deg) scale(1);opacity:1}}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.25);opacity:.55}}
-@keyframes slide{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-@keyframes bounce{0%,80%,100%{transform:scale(.6);opacity:.5}40%{transform:scale(1.2);opacity:1}}
-@keyframes blink{0%,100%{opacity:.6}50%{opacity:1}}
-@keyframes fade{from{opacity:0}to{opacity:1}}
+        [data-theme="light"] {
+            --bg: #ffffff;
+            --bg-elevated: #fafafa;
+            --bg-card: #f5f5f5;
+            --bg-hover: #ebebeb;
+            --border: #e5e5e5;
+            --border-light: #d4d4d4;
+            --text: #0a0a0a;
+            --text-muted: #525252;
+            --text-dim: #737373;
+            --accent: #0a0a0a;
+            --accent-soft: rgba(0, 0, 0, 0.05);
+            --watermark-color: rgba(0, 0, 0, 0.03);
+        }
 
-/* ============================================================
-   ===== MOBILE SMALL (≤480px) ===============================
-   ============================================================ */
-@media(max-width:480px){
-  .hdr{padding:10px 12px;gap:10px;min-height:58px}
-  .logo{--s:40px}
-  .ttl b{font-size:.98rem}
-  .ttl p{font-size:.66rem}
-  .acts{gap:5px}
-  .ib{width:38px;height:38px;border-radius:11px}
-  .ic{width:20px;height:20px}
-  .modes{padding:8px 12px;gap:6px}
-  .chip{padding:8px 14px;font-size:.8rem;gap:6px}
-  .chip .ic{width:16px;height:16px}
-  .chat{padding:15px 12px 12px;gap:15px}
-  .av{width:32px;height:32px;font-size:.66rem}
-  .ai .av span{font-size:.6rem}
-  .mb{max-width:calc(100% - 42px)}
-  .ub{padding:11px 15px;font-size:.95rem;line-height:1.55}
-  .ai-text{font-size:.95rem;line-height:1.7}
-  .mf{font-size:.68rem}
-  .cp{padding:6px 12px;font-size:.72rem}
-  .think{padding:11px 15px}
-  .tt{font-size:.84rem}
-  .empty{padding:10px}
-  .empty .logo{--s:66px;--b:5px;margin-bottom:18px}
-  .empty h2{font-size:1.4rem}
-  .empty p{font-size:.9rem;margin:6px 0 20px}
-  .idea{padding:13px 15px;font-size:.88rem;line-height:1.5;border-radius:13px}
-  .ideas{gap:9px}
-  .comp{padding:7px 11px 5px}
-  .box{border-radius:20px}
-  .row{padding:4px;gap:2px}
-  .row textarea{font-size:1.02rem;padding:10px 4px;line-height:1.55}
-  .row .ib{width:42px;height:44px}
-  .row .ib .ic{width:22px;height:22px}
-  .send{width:44px;height:46px}
-  .send .ic{width:22px;height:22px}
-  .pv{width:54px;height:54px}
-  .prev{padding:10px 12px 0}
-  footer{font-size:.66rem;padding-bottom:calc(6px + var(--safe))}
-  .card{padding:24px 20px;border-radius:20px}
-  .card h2,.card h3{font-size:1.3rem}
-  .card input{padding:13px 15px;font-size:1rem;margin-bottom:11px;border-radius:12px}
-  .b1,.b2{padding:13px 20px;font-size:.92rem;border-radius:12px}
-  .tabs{padding:4px;margin:14px 0}
-  .tab{padding:10px;font-size:.88rem}
-  .sub{font-size:.88rem;margin-bottom:13px}
-  .link{font-size:.84rem}
-  .amsg{font-size:.84rem}
-  .captcha-wrap{transform:scale(.96);min-height:80px}
-  .x{width:34px;height:34px;font-size:.86rem}
-  .welcome{padding:20px}
-  .wc{max-width:100%}
-  .wc .logo{--s:76px;--b:5px;margin-bottom:20px}
-  .wc h2{font-size:1.5rem}
-  .wc h2 span{font-size:1.65rem}
-  .wc p{font-size:.92rem;margin:8px 0 24px}
-  .btns{gap:10px}
-  .devs{grid-template-columns:1fr;gap:10px}
-  .dev{padding:14px 12px}
-  .dev img{width:64px;height:64px}
-  .dn{font-size:.95rem}
-  .dr{font-size:.78rem}
-  .side{max-width:100%}
-  .sh{padding:14px}
-  .sh h3{font-size:1.1rem}
-  .hi{padding:12px}
-  .ht{font-size:.92rem}
-  .hv{font-size:.8rem}
-  .ui{padding:8px}
-  .ua{width:36px;height:36px;font-size:.82rem}
-  .ue{font-size:.82rem}
-  .del{padding:6px 12px;font-size:.76rem}
-  .toast{padding:11px 16px;font-size:.86rem;bottom:calc(100px + var(--safe))}
-}
+        * { margin: 0; padding: 0; box-sizing: border-box; }
 
-@media(max-width:360px){
-  .hdr{padding:9px 11px;gap:9px;min-height:56px}
-  .logo{--s:36px}
-  .ttl b{font-size:.92rem}
-  .ib{width:36px;height:36px}
-  .ic{width:19px;height:19px}
-  .chip{padding:7px 12px;font-size:.76rem}
-  .ub{font-size:.92rem;padding:10px 14px}
-  .ai-text{font-size:.92rem}
-  .av{width:28px;height:28px}
-  .mb{max-width:calc(100% - 38px)}
-  .empty h2{font-size:1.28rem}
-  .idea{font-size:.84rem;padding:11px 13px}
-  .row textarea{font-size:.98rem}
-  .send{width:42px;height:44px}
-}
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 40px;
+        }
 
-@media(min-width:481px){
-.chat{padding:18px max(16px,calc((100% - 800px)/2)) 14px;gap:17px}
-.comp{padding:8px 14px 4px}
-.box{border-radius:21px}
-.row textarea{font-size:1rem}
-.ai-text{font-size:1rem}
-.ub{font-size:1rem;padding:11px 16px}
-.av{width:34px;height:34px}
-.mb{max-width:calc(100% - 46px)}
-.ideas{grid-template-columns:1fr 1fr}
-.devs{grid-template-columns:1fr 1fr}
-}
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            overflow-x: hidden;
+            line-height: 1.6;
+            transition: background 0.4s ease, color 0.4s ease;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            position: relative;
+        }
 
-@media(min-width:1024px){
-.hdr{padding:12px 20px;gap:14px;min-height:68px}
-.logo{--s:46px}
-.ttl b{font-size:1.08rem}
-.ttl p{font-size:.72rem}
-.ib{width:42px;height:42px}
-.ic{width:22px;height:22px}
-.modes{padding:9px 20px;gap:7px}
-.chip{padding:9px 16px;font-size:.85rem}
-.chat{padding:22px max(22px,calc((100% - 900px)/2)) 18px;gap:19px}
-.av{width:36px;height:36px}
-.mb{max-width:calc(100% - 48px)}
-.ub{font-size:1rem;padding:12px 17px}
-.ai-text{font-size:1rem;max-width:78ch}
-.empty h2{font-size:1.65rem}
-.empty .logo{--s:72px}
-.idea{font-size:.9rem;padding:14px 16px}
-.comp{padding:9px 20px 5px}
-.row textarea{font-size:1.04rem;padding:11px 4px}
-.send{width:46px;height:48px}
-.card{max-width:460px;padding:28px 24px}
-.devs{grid-template-columns:1fr 1fr}
-footer{font-size:.7rem}
-}
-</style>
+        .serif {
+            font-family: 'Instrument Serif', Georgia, serif;
+            font-weight: 400;
+            font-style: italic;
+        }
+
+        ::selection {
+            background: var(--text);
+            color: var(--bg);
+        }
+
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: var(--bg); }
+        ::-webkit-scrollbar-thumb { background: var(--border-light); border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--text-dim); }
+
+        /* Watermark Background */
+        .watermark {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+            opacity: 1;
+        }
+
+        .watermark::before {
+            content: '';
+            position: absolute;
+            inset: -50%;
+            background-image: 
+                repeating-linear-gradient(
+                    -45deg,
+                    transparent,
+                    transparent 80px,
+                    var(--watermark-color) 80px,
+                    var(--watermark-color) 81px
+                );
+        }
+
+        .watermark-text {
+            position: absolute;
+            inset: 0;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(8, 1fr);
+            transform: rotate(-22deg) scale(1.4);
+            transform-origin: center;
+            pointer-events: none;
+        }
+
+        .watermark-text span {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            font-size: 28px;
+            letter-spacing: 0.15em;
+            color: var(--watermark-color);
+            text-transform: uppercase;
+            white-space: nowrap;
+            user-select: none;
+        }
+
+        [data-theme="light"] .watermark-text span {
+            color: var(--watermark-color);
+        }
+
+        /* Sidebar */
+        .sidebar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: var(--sidebar-width);
+            height: 100vh;
+            background: var(--bg-elevated);
+            border-right: 1px solid var(--border);
+            z-index: 100;
+            display: flex;
+            flex-direction: column;
+            padding: 20px 16px;
+            transition: transform 0.5s cubic-bezier(0.65, 0, 0.35, 1);
+        }
+
+        .sidebar.hidden {
+            transform: translateX(-100%);
+        }
+
+        .sidebar-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 24px;
+            padding: 0 4px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            font-size: 14px;
+            letter-spacing: -0.01em;
+        }
+
+        .logo-mark {
+            width: 26px;
+            height: 26px;
+            border-radius: 6px;
+            background: var(--text);
+            color: var(--bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        .sidebar-hide-btn {
+            width: 28px;
+            height: 28px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            background: transparent;
+            color: var(--text-muted);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+        }
+
+        .sidebar-hide-btn:hover {
+            color: var(--text);
+            border-color: var(--border-light);
+            background: var(--accent-soft);
+        }
+
+        .sidebar-nav {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            flex: 1;
+        }
+
+        .sidebar-nav a {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 12px;
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 400;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+            position: relative;
+        }
+
+        .sidebar-nav a:hover {
+            color: var(--text);
+            background: var(--accent-soft);
+        }
+
+        .sidebar-nav a.active {
+            color: var(--text);
+            background: var(--accent-soft);
+        }
+
+        .sidebar-nav a.active::before {
+            content: '';
+            position: absolute;
+            left: -16px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 2px;
+            height: 16px;
+            background: var(--text);
+            border-radius: 2px;
+        }
+
+        .sidebar-nav a .nav-icon {
+            width: 16px;
+            height: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-dim);
+        }
+
+        .sidebar-footer {
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .sidebar-version {
+            font-size: 12px;
+            color: var(--text-dim);
+        }
+
+        .theme-btn {
+            width: 32px;
+            height: 32px;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+            background: transparent;
+            color: var(--text-muted);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+        }
+
+        .theme-btn:hover {
+            color: var(--text);
+            border-color: var(--border-light);
+        }
+
+        /* Toggle Button */
+        .sidebar-toggle {
+            position: fixed;
+            top: 16px;
+            left: 16px;
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            background: var(--bg-elevated);
+            color: var(--text);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 99;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateX(-10px) scale(0.9);
+            transition: all 0.4s cubic-bezier(0.65, 0, 0.35, 1);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .sidebar-toggle.visible {
+            opacity: 1;
+            pointer-events: all;
+            transform: translateX(0) scale(1);
+        }
+
+        .sidebar-toggle:hover {
+            background: var(--bg-hover);
+            border-color: var(--border-light);
+            transform: translateX(0) scale(1.05);
+        }
+
+        .sidebar-toggle:active {
+            transform: translateX(0) scale(0.95);
+        }
+
+        /* Main Content */
+        .main {
+            margin-left: var(--sidebar-width);
+            transition: margin-left 0.5s cubic-bezier(0.65, 0, 0.35, 1);
+            min-height: 100vh;
+            position: relative;
+            z-index: 1;
+        }
+
+        .main.expanded {
+            margin-left: 0;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 32px;
+        }
+
+        /* Hero */
+        .hero {
+            padding: 80px 0 60px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .hero-content {
+            max-width: 720px;
+        }
+
+        .hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 5px 12px;
+            border: 1px solid var(--border);
+            border-radius: 100px;
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+            background: var(--bg-elevated);
+        }
+
+        .hero-tag .dot {
+            width: 6px;
+            height: 6px;
+            background: #10b981;
+            border-radius: 50%;
+            box-shadow: 0 0 8px #10b981;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 4.5vw, 3.25rem);
+            font-weight: 500;
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+            margin-bottom: 16px;
+        }
+
+        .hero h1 .serif {
+            color: var(--text-muted);
+        }
+
+        .hero-desc {
+            font-size: 1rem;
+            color: var(--text-muted);
+            max-width: 560px;
+            margin-bottom: 28px;
+            line-height: 1.6;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 48px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border: none;
+            font-family: inherit;
+        }
+
+        .btn-primary {
+            background: var(--text);
+            color: var(--bg);
+        }
+
+        .btn-primary:hover { opacity: 0.85; transform: translateY(-1px); }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--text);
+            border: 1px solid var(--border);
+        }
+
+        .btn-secondary:hover {
+            background: var(--accent-soft);
+            border-color: var(--border-light);
+            transform: translateY(-1px);
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 48px;
+            padding-top: 32px;
+            border-top: 1px solid var(--border);
+        }
+
+        .stat-number {
+            font-size: 1.5rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            color: var(--text);
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        /* Sections */
+        section {
+            padding: 64px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section-header {
+            margin-bottom: 36px;
+        }
+
+        .section-label {
+            font-size: 12px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .section-header h2 {
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+            margin-bottom: 8px;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 14px;
+            max-width: 560px;
+        }
+
+        /* About */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 48px;
+            align-items: start;
+        }
+
+        .about-text h3 {
+            font-size: 1.5rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            line-height: 1.3;
+            margin-bottom: 16px;
+        }
+
+        .about-text p {
+            color: var(--text-muted);
+            margin-bottom: 12px;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .about-highlights {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1px;
+            background: var(--border);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 24px;
+        }
+
+        .highlight-item {
+            padding: 16px;
+            background: var(--bg);
+            transition: background 0.2s ease;
+        }
+
+        .highlight-item:hover { background: var(--bg-elevated); }
+
+        .highlight-label {
+            font-size: 11px;
+            color: var(--text-dim);
+            margin-bottom: 4px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .highlight-text {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text);
+        }
+
+        .about-visual {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .visual-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 18px 20px;
+            transition: all 0.3s ease;
+        }
+
+        .visual-card:hover {
+            border-color: var(--border-light);
+            transform: translateX(4px);
+        }
+
+        .visual-card-title {
+            font-size: 13px;
+            font-weight: 500;
+            margin-bottom: 4px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .visual-card-title::before {
+            content: '';
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: var(--text);
+        }
+
+        .visual-card-desc {
+            font-size: 12px;
+            color: var(--text-muted);
+            line-height: 1.6;
+            padding-left: 15px;
+        }
+
+        /* Features */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1px;
+            background: var(--border);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .feature-card {
+            background: var(--bg);
+            padding: 24px;
+            transition: background 0.3s ease;
+            cursor: default;
+        }
+
+        .feature-card:hover { background: var(--bg-elevated); }
+
+        .feature-num {
+            font-size: 12px;
+            color: var(--text-dim);
+            margin-bottom: 14px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .feature-card h3 {
+            font-size: 15px;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+            margin-bottom: 6px;
+        }
+
+        .feature-card p {
+            color: var(--text-muted);
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        /* Modes */
+        .modes-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+
+        .mode-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 22px 20px;
+            transition: all 0.3s ease;
+        }
+
+        .mode-card:hover {
+            border-color: var(--border-light);
+            transform: translateY(-2px);
+        }
+
+        .mode-name {
+            font-size: 1.25rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            margin-bottom: 4px;
+        }
+
+        .mode-subtitle {
+            font-size: 11px;
+            color: var(--text-dim);
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .mode-card p {
+            color: var(--text-muted);
+            font-size: 13px;
+            line-height: 1.55;
+        }
+
+        /* Developers */
+        .dev-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            max-width: 900px;
+        }
+
+        .dev-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            transition: all 0.3s ease;
+        }
+
+        .dev-card:hover {
+            border-color: var(--border-light);
+        }
+
+        .dev-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 16px;
+        }
+
+        .dev-avatar {
+            width: 56px;
+            height: 56px;
+            border-radius: 10px;
+            overflow: hidden;
+            background: var(--bg-elevated);
+            flex-shrink: 0;
+            border: 1px solid var(--border);
+        }
+
+        .dev-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .dev-info h3 {
+            font-size: 15px;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+            margin-bottom: 2px;
+        }
+
+        .dev-role {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        .dev-school {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 14px;
+            line-height: 1.5;
+        }
+
+        .dev-skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .dev-skill {
+            padding: 4px 10px;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border);
+            border-radius: 5px;
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+
+        /* SEO Content */
+        .seo-section {
+            background: var(--bg-elevated);
+        }
+
+        .seo-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+        }
+
+        .seo-block h3 {
+            font-size: 15px;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+            margin-bottom: 12px;
+        }
+
+        .seo-block p, .seo-block li {
+            color: var(--text-muted);
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .seo-block ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .seo-block ul li {
+            padding: 8px 0;
+            padding-left: 16px;
+            position: relative;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .seo-block ul li:last-child { border-bottom: none; }
+
+        .seo-block ul li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 16px;
+            width: 6px;
+            height: 1px;
+            background: var(--text-dim);
+        }
+
+        .keyword-cloud {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 12px;
+        }
+
+        .keyword-tag {
+            padding: 4px 10px;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 5px;
+            font-size: 11px;
+            color: var(--text-muted);
+            transition: all 0.2s ease;
+        }
+
+        .keyword-tag:hover {
+            border-color: var(--border-light);
+            color: var(--text);
+        }
+
+        /* FAQ */
+        .faq-container {
+            max-width: 720px;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+        }
+
+        .faq-question {
+            padding: 18px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+            font-weight: 500;
+            font-size: 15px;
+            transition: color 0.2s ease;
+            gap: 24px;
+            text-align: left;
+        }
+
+        .faq-question:hover { color: var(--text-muted); }
+
+        .faq-toggle {
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            color: var(--text-dim);
+            transition: transform 0.3s ease;
+            font-size: 16px;
+            font-weight: 300;
+        }
+
+        .faq-item.active .faq-toggle { transform: rotate(45deg); }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+
+        .faq-item.active .faq-answer { max-height: 300px; }
+
+        .faq-answer p {
+            padding-bottom: 18px;
+            color: var(--text-muted);
+            line-height: 1.7;
+            font-size: 14px;
+            max-width: 640px;
+        }
+
+        /* CTA */
+        .cta-card {
+            max-width: 640px;
+            padding: 48px 32px;
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            background: var(--bg-card);
+            text-align: center;
+            margin: 0 auto;
+        }
+
+        .cta-card h2 {
+            font-size: clamp(1.5rem, 2.5vw, 2rem);
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .cta-card p {
+            color: var(--text-muted);
+            margin-bottom: 24px;
+            font-size: 14px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* Footer */
+        footer {
+            padding: 40px 0 24px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 32px;
+            margin-bottom: 32px;
+        }
+
+        .footer-brand p {
+            color: var(--text-muted);
+            font-size: 13px;
+            line-height: 1.6;
+            margin-top: 12px;
+            max-width: 320px;
+        }
+
+        .footer-col h4 {
+            font-size: 12px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            color: var(--text);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .footer-col a {
+            display: block;
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 13px;
+            padding: 3px 0;
+            transition: color 0.2s ease;
+        }
+
+        .footer-col a:hover { color: var(--text); }
+
+        .footer-bottom {
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .footer-bottom p {
+            color: var(--text-dim);
+            font-size: 12px;
+        }
+
+        .footer-bottom-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .footer-bottom-links a {
+            color: var(--text-dim);
+            text-decoration: none;
+            font-size: 12px;
+            transition: color 0.2s ease;
+        }
+
+        .footer-bottom-links a:hover { color: var(--text); }
+
+        /* Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-scale {
+            opacity: 0;
+            transform: scale(0.96);
+            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
+        }
+
+        .reveal-scale.visible {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .reveal-left {
+            opacity: 0;
+            transform: translateX(-24px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
+        }
+
+        .reveal-left.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .reveal-delay-1 { transition-delay: 0.08s; }
+        .reveal-delay-2 { transition-delay: 0.16s; }
+        .reveal-delay-3 { transition-delay: 0.24s; }
+        .reveal-delay-4 { transition-delay: 0.32s; }
+        .reveal-delay-5 { transition-delay: 0.40s; }
+        .reveal-delay-6 { transition-delay: 0.48s; }
+        .reveal-delay-7 { transition-delay: 0.56s; }
+        .reveal-delay-8 { transition-delay: 0.64s; }
+
+        /* Stagger grid children */
+        .stagger-grid > * {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .stagger-grid.visible > *:nth-child(1) { transition-delay: 0.05s; opacity: 1; transform: translateY(0); }
+        .stagger-grid.visible > *:nth-child(2) { transition-delay: 0.1s; opacity: 1; transform: translateY(0); }
+        .stagger-grid.visible > *:nth-child(3) { transition-delay: 0.15s; opacity: 1; transform: translateY(0); }
+        .stagger-grid.visible > *:nth-child(4) { transition-delay: 0.2s; opacity: 1; transform: translateY(0); }
+        .stagger-grid.visible > *:nth-child(5) { transition-delay: 0.25s; opacity: 1; transform: translateY(0); }
+        .stagger-grid.visible > *:nth-child(6) { transition-delay: 0.3s; opacity: 1; transform: translateY(0); }
+        .stagger-grid.visible > *:nth-child(7) { transition-delay: 0.35s; opacity: 1; transform: translateY(0); }
+        .stagger-grid.visible > *:nth-child(8) { transition-delay: 0.4s; opacity: 1; transform: translateY(0); }
+        .stagger-grid.visible > *:nth-child(9) { transition-delay: 0.45s; opacity: 1; transform: translateY(0); }
+
+        /* Mobile Menu Overlay */
+        .mobile-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 98;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .mobile-overlay.open {
+            display: block;
+            opacity: 1;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .features-grid { grid-template-columns: repeat(2, 1fr); }
+            .modes-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+            .watermark-text { grid-template-columns: repeat(3, 1fr); }
+        }
+
+        @media (max-width: 768px) {
+            :root { --sidebar-width: 240px; }
+
+            .sidebar {
+                transform: translateX(-100%);
+            }
+
+            .sidebar.mobile-open {
+                transform: translateX(0);
+            }
+
+            .sidebar-toggle {
+                opacity: 1;
+                pointer-events: all;
+                transform: translateX(0) scale(1);
+            }
+
+            .main {
+                margin-left: 0;
+            }
+
+            .container { padding: 0 20px; }
+
+            section { padding: 48px 0; }
+
+            .hero { padding: 60px 0 40px; }
+            .hero-stats { gap: 24px; flex-wrap: wrap; }
+
+            .about-grid { grid-template-columns: 1fr; gap: 32px; }
+
+            .features-grid { grid-template-columns: 1fr; }
+            .modes-grid { grid-template-columns: 1fr; }
+            .dev-grid { grid-template-columns: 1fr; }
+            .seo-grid { grid-template-columns: 1fr; gap: 24px; }
+
+            .footer-grid { grid-template-columns: 1fr; gap: 24px; }
+            .footer-bottom { flex-direction: column; text-align: center; }
+
+            .cta-card { padding: 36px 20px; }
+
+            .watermark-text { 
+                grid-template-columns: repeat(2, 1fr); 
+                font-size: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 { font-size: 1.75rem; }
+            .hero-desc { font-size: 14px; }
+            .hero-buttons { flex-direction: column; align-items: stretch; }
+            .hero-stats { flex-direction: column; gap: 16px; }
+            .about-highlights { grid-template-columns: 1fr; }
+            .watermark-text span { font-size: 16px; }
+        }
+    </style>
 </head>
-<body>
+<body data-theme="dark">
 
-<!-- CATATAN PENTING SEO: 
-     Blok "hidden" yang sebelumnya ada DIHAPUS karena Google menghukum situs yang menyembunyikan teks (display:none).
-     Sebagai gantinya, konten kaya kata kunci (Giska AI, Gizkha, alternatif Gemini) dipindahkan ke dalam 
-     Modal "Tentang" (#about) dengan class "seo-context". Ini 100% aman, tetap terbaca oleh Googlebot, 
-     dan tidak merusak tampilan UI.
--->
+    <!-- Watermark Background -->
+    <div class="watermark" aria-hidden="true">
+        <div class="watermark-text">
+            <span>GXR Prime Ai</span><span>GXR Prime Ai</span><span>GXR Prime Ai</span><span>GXR Prime Ai</span>
+            <span>GXR Prime Ai</span><span>GXR Prime Ai</span><span>GXR Prime Ai</span><span>GXR Prime Ai</span>
+            <span>GXR Prime Ai</span><span>GXR Prime Ai</span><span>GXR Prime Ai</span><span>GXR Prime Ai</span>
+            <span>GXR Prime Ai</span><span>GXR Prime Ai</span><span>GXR Prime Ai</span><span>GXR Prime Ai</span>
+            <span>GXR Prime Ai</span><span>GXR Prime Ai</span><span>GXR Prime Ai</span><span>GXR Prime Ai</span>
+            <span>GXR Prime Ai</span><span>GXR Prime Ai</span><span>GXR Prime Ai</span><span>GXR Prime Ai</span>
+            <span>GXR Prime Ai</span><span>GXR Prime Ai</span><span>GXR Prime Ai</span><span>GXR Prime Ai</span>
+            <span>GXR Prime Ai</span><span>GXR Prime Ai</span><span>GXR Prime Ai</span><span>GXR Prime Ai</span>
+        </div>
+    </div>
 
-<div class="splash" id="splash"><div class="logo sw"><span class="ring"></span><div class="hex"></div><div class="hx"><span>GXR</span></div></div></div>
-<div class="app">
-<header class="hdr">
-<div class="logo"><div class="hex"></div><div class="hx"><span>GXR</span></div></div>
-<div class="ttl"><h1><b>GXR Prime Ai</b><i class="dot"></i></h1><p>GXR Prime V7 Provus 4</p></div>
-<div class="acts">
-<button class="ib" id="nc" title="Obrolan baru" aria-label="Obrolan baru"><svg class="ic" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
-<button class="ib" id="tm" title="Ganti tema" aria-label="Ganti tema"></button>
-<button class="ib" id="ab" title="Tentang" aria-label="Tentang"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></button>
-<button class="ib" id="hb" title="Riwayat" aria-label="Riwayat"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></button>
-</div>
-</header>
-<nav class="modes" aria-label="Mode AI">
-<button class="chip active" data-mode="flash" aria-pressed="true"><svg class="ic" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg>Flash</button>
-<button class="chip" data-mode="pro" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.9-5 4.8 1.2 6.9-6-3.3-6 3.3 1.2-6.9-5-4.8 6.9-.9z"/></svg>Pro</button>
-<button class="chip" data-mode="critical" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>Critical</button>
-<button class="chip" data-mode="explorer" aria-pressed="false"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20"/></svg>Explorer</button>
-</nav>
-<main class="stage"><div class="chat" id="chat" role="log" aria-live="polite"></div>
-<button class="down" id="down" aria-label="Gulir ke pesan terbaru"><svg class="ic" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button></main>
-<div class="comp"><div class="box">
-<div class="prev" id="prev"></div>
-<div class="row">
-<button class="ib" id="att" title="Lampirkan gambar atau file" aria-label="Lampirkan gambar atau file"><svg class="ic" viewBox="0 0 24 24"><path d="M21.4 11.1l-9.2 9.2a6 6 0 0 1-8.5-8.5l9.2-9.2a4 4 0 0 1 5.7 5.7l-9.2 9.2a2 2 0 0 1-2.8-2.8l8.5-8.5"/></svg></button>
-<textarea id="inp" rows="1" maxlength="2500" placeholder="Ketik pesan..." aria-label="Pesan" autocomplete="off"></textarea>
-<button class="send" id="send" aria-label="Kirim"></button>
-</div>
-<input type="file" id="fi" multiple hidden>
-</div></div>
-<footer>© 2026 GXR Prime Ai — Karya M Giska Ramadhan & Rizki Dimas O</footer>
-</div>
+    <!-- Sidebar Toggle Button -->
+    <button class="sidebar-toggle" id="sidebarToggle" aria-label="Tampilkan navigasi">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
 
-<div class="welcome" id="welcome"><div class="wc">
-<div class="logo"><div class="hex"></div><div class="hx"><span>GXR</span></div></div>
-<h2><span>Selamat Datang!</span>di GXR Prime Ai</h2>
-<p>Asisten AI premium buatan Indonesia yang siap membantu Anda.</p>
-<div class="btns"><button class="b1" id="guestBtn">Mulai sebagai Tamu</button><button class="b2" id="loginBtn">Masuk dengan Akun</button></div>
-</div></div>
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar" role="navigation" aria-label="Main Navigation">
+        <div class="sidebar-header">
+            <a href="#" class="logo" aria-label="GXR Prime Ai">
+                <div class="logo-mark">G</div>
+                <span>GXR Prime Ai</span>
+            </a>
+            <button class="sidebar-hide-btn" id="sidebarHideBtn" aria-label="Sembunyikan navigasi">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+        </div>
 
-<div class="ov" id="about" role="dialog" aria-modal="true" aria-label="Tentang GXR Prime Ai"><div class="card">
-<h2 class="gt">GXR Prime Ai</h2><p class="sub">Tentang Pengembang AI</p>
-<p style="font-size:.84rem;color:var(--text2)">Dibangun untuk keamanan konten dan performa terbaik.</p>
-<div class="devs">
-<div class="dev"><img src="https://i.supaimg.com/a3ae0df3-e811-4431-9ebd-7da3eb10d395/e5010adb-31a2-4ad5-a679-9bdd4969203e.jpg" alt="M Giska Ramadhan - AI Engineer GXR Prime"><div class="dn">M Giska Ramadhan</div><div class="dr">Co-Founder · AI Engineer</div><div class="dr" style="margin-top:3px;font-size:.7rem">Kelas XII-1 IPA Murni<br>SMA N 1 Parakan</div><div class="dr" style="margin-top:3px;font-size:.68rem;color:var(--ac)">AI · Model · Prompt</div></div>
-<div class="dev"><img src="https://i.supaimg.com/a3ae0df3-e811-4431-9ebd-7da3eb10d395/008946ce-aa87-48d1-95a9-62fe636fb714.png" alt="Rizki Dimas O - Fullstack Developer GXR Prime"><div class="dn">Rizki Dimas O</div><div class="dr">Co-Founder · Fullstack Dev</div><div class="dr" style="margin-top:3px;font-size:.7rem">Siswa SMK Negeri 1<br>Temanggung</div><div class="dr" style="margin-top:3px;font-size:.68rem;color:var(--ac)">Frontend · Backend · Security</div></div>
-</div>
+        <nav class="sidebar-nav">
+            <a href="#beranda" class="active">
+                <span class="nav-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
+                Beranda
+            </a>
+            <a href="#tentang">
+                <span class="nav-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg></span>
+                Tentang
+            </a>
+            <a href="#fitur">
+                <span class="nav-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+                Fitur
+            </a>
+            <a href="#mode">
+                <span class="nav-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span>
+                Mode AI
+            </a>
+            <a href="#pengembang">
+                <span class="nav-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+                Pengembang
+            </a>
+            <a href="#seo-content">
+                <span class="nav-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+                Informasi
+            </a>
+            <a href="#faq">
+                <span class="nav-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
+                FAQ
+            </a>
+            <a href="#mulai">
+                <span class="nav-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+                Mulai Chat
+            </a>
+        </nav>
 
-<!-- ===== SEO CONTEXT SECTION (Aman & Kaya Kata Kunci) ===== -->
-<div class="seo-context">
-  <h4>Profil Pengembang & Informasi Teknis</h4>
-  <p><strong>GXR Prime Ai</strong> adalah asisten kecerdasan buatan (AI) premium gratis yang dikembangkan di Indonesia oleh dua pengembang muda berbakat dari Temanggung, Jawa Tengah: <strong>M Giska Ramadhan</strong> (sering juga dicari dengan kata kunci <em>Giska AI</em>, <em>Gizkha Ramadhan</em>, atau <em>Giska Temanggung</em>) dan <strong>Rizki Dimas O</strong>.</p>
-  <p>Sebagai <strong>alternatif AI Gemini</strong> dan ChatGPT yang dioptimalkan untuk pengguna Indonesia, GXR Prime menawarkan arsitektur yang lebih ringan dengan 4 mode khusus (Flash, Pro, Critical, Explorer), kemampuan analisis gambar dan file, serta sistem keamanan berlapis yang menjaga privasi data pengguna tetap aman.</p>
-</div>
-<!-- ========================================== -->
+        <div class="sidebar-footer">
+            <span class="sidebar-version">V7 · Provus 4</span>
+            <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </button>
+        </div>
+    </aside>
 
-<button class="b2" id="aboutClose" style="margin-top:16px">Tutup</button>
-</div></div>
+    <!-- Mobile Overlay -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
 
-<div class="ov" id="auth" role="dialog" aria-modal="true" aria-labelledby="authTitle"><div class="card">
-<button class="x" id="authClose" aria-label="Tutup">✕</button>
-<h3 id="authTitle">Masuk</h3><p class="sub" id="authSub">Masuk ke akun GXR Prime Ai Anda</p>
-<div class="tabs"><button type="button" class="tab active" id="tabL">Masuk</button><button type="button" class="tab" id="tabR">Daftar</button></div>
-<form id="authForm" novalidate>
-<input type="email" id="aEmail" placeholder="Email" autocomplete="email">
-<input type="password" id="aPass" placeholder="Password" autocomplete="current-password">
-<input type="password" id="aPass2" placeholder="Konfirmasi Password" autocomplete="new-password" hidden>
-<div class="captcha-wrap" id="captchaWrap">
-<div class="g-recaptcha" data-sitekey="6LdmDBguAAAAABj8mlZfk3-FExfLH7M9XZjqrdJV" data-callback="onCaptchaSuccess" data-expired-callback="onCaptchaExpired"></div>
-</div>
-<button type="submit" class="b1 full" id="aSubmit">Masuk</button>
-</form>
-<button type="button" class="link" id="forgot">Lupa Password?</button>
-<div class="rbox" id="rBox"><p>Masukkan email Anda, password akan direset secara otomatis.</p><input type="email" id="rEmail" placeholder="Email untuk reset" autocomplete="email"><button type="button" class="b1 full" id="rBtn">Reset Password</button></div>
-<div class="amsg" id="aMsg" role="alert"></div>
-</div></div>
+    <!-- Main Content -->
+    <main class="main" id="main">
 
-<div class="ov" id="hOver"></div>
-<aside class="side" id="side" aria-label="Riwayat obrolan">
-<div class="sh"><h3>Riwayat Obrolan</h3><button class="x" id="hClose" aria-label="Tutup riwayat">✕</button></div>
-<div class="su" id="hUser"></div>
-<div class="sl" id="hList"></div>
-<div class="sf"><button class="b1" id="hNew">Obrolan Baru</button><button class="b2" id="hClear">Hapus Semua Riwayat</button></div>
-</aside>
-<div class="toast" id="toast" role="status"></div>
+        <!-- Hero -->
+        <header class="hero" id="beranda">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-tag reveal">
+                        <span class="dot"></span>
+                        <span>AI Premium Buatan Indonesia</span>
+                    </div>
 
-<script>
-(()=>{
-'use strict';
-const $=id=>document.getElementById(id);
-const splash=$('splash');
-setTimeout(()=>{splash.classList.add('hidden');setTimeout(()=>splash.remove(),800)},1800);
+                    <h1 class="reveal reveal-delay-1">
+                        Asisten AI yang<br>
+                        <span class="serif">cepat, cerdas,</span> dan gratis.
+                    </h1>
 
-const WORKER=(()=>{try{return atob('aHR0cHM6Ly9teS1maXJzdC13b3JrZXIuZ3l6eGNhcmFtLndvcmtlcnMuZGV2Lw==')}catch(e){return ''}})()||'https://my-first-worker.gyzxcaram.workers.dev/';
-const K={user:'gxr_current_user',sess:'gxr_chat_sessions_v17',img:'gxr_image_usage',users:'gxr_users',theme:'gxr_theme'};
-const MAX_HIST=24,MAX_IMG_DAY=6,MAX_IMG_SEND=3,MAX_DOC_SEND=2;
-const IMGT=['image/jpeg','image/png','image/gif','image/webp'];
-const EXT='pdf doc docx txt csv json xml md html css js py java cpp c h yaml yml toml ini cfg log sh bat sql r rb php go rs swift kt dart'.split(' ');
-const ICON=d=>'<svg class="ic" viewBox="0 0 24 24">'+d+'</svg>';
-const SEND=ICON('<path d="M12 19V5M5 12l7-7 7 7"/>'),STOP=ICON('<rect x="7" y="7" width="10" height="10" rx="2" fill="currentColor"/>');
-const SUN=ICON('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>');
-const MOON=ICON('<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>');
-const IDEAS=['Tulis email permintaan maaf yang sopan untuk klien','Jelaskan cara kerja blockchain dengan bahasa sederhana','Bantu hitung cicilan KPR 20 tahun','Buat contoh kode Python untuk membaca file CSV'];
+                    <p class="hero-desc reveal reveal-delay-2">
+                        GXR Prime Ai adalah platform kecerdasan buatan premium yang dibangun oleh developer muda Indonesia. Dirancang untuk pelajar, developer, dan profesional yang membutuhkan asisten AI berkualitas tinggi.
+                    </p>
 
-let user=null,convo=[],mode='flash',chatId=null,sessions=[],imgs=[],docs=[],busy=false,ctrl=null,stopped=false,imgUsed=0,imgDay='',authMode='login',near=true,raf=0,tt=0;
-let captchaToken=null;
-const chat=$('chat'),down=$('down'),inp=$('inp'),sendBtn=$('send'),fi=$('fi'),chips=document.querySelectorAll('.chip');
-const coarse=matchMedia('(pointer:coarse)').matches;
-const vv=window.visualViewport;
+                    <div class="hero-buttons reveal reveal-delay-3">
+                        <a href="#mulai" class="btn btn-primary">
+                            Mulai Chat
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </a>
+                        <a href="#tentang" class="btn btn-secondary">Pelajari Lebih Lanjut</a>
+                    </div>
 
-const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
-const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
-const pad=n=>String(n).padStart(2,'0');
-const now=()=>{const d=new Date();return pad(d.getHours())+':'+pad(d.getMinutes())};
-const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
-const today=()=>new Date().toDateString();
-const initial=e=>e?e.slice(0,2).toUpperCase():'?';
-const ext=n=>(String(n).split('.').pop()||'').toLowerCase();
-const owner=()=>user&&user.email?user.email:'guest@tamu';
-const norm=e=>(!e||e==='guest')?'guest@tamu':e;
-const mine=s=>norm(s.userEmail)===owner();
-function toast(m,ok){const t=$('toast');t.textContent=m;t.className='toast show'+(ok?' ok':'');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2800)}
+                    <div class="hero-stats reveal reveal-delay-4">
+                        <div>
+                            <div class="stat-number">4</div>
+                            <div class="stat-label">Mode AI</div>
+                        </div>
+                        <div>
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Gratis</div>
+                        </div>
+                        <div>
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Aktif</div>
+                        </div>
+                        <div>
+                            <div class="stat-number">V7</div>
+                            <div class="stat-label">Provus 4</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
 
-const Sec={hits:[],last:0,until:0,
- clean(t){return String(t||'').replace(/\u0000/g,'').slice(0,2500)},
- fp(){return[navigator.userAgent,navigator.language,screen.width+'x'+screen.height,navigator.platform,new Date().getTimezoneOffset()].join('|')},
- limited(){const n=Date.now();if(n<this.until)return Math.ceil((this.until-n)/1000);if(n-this.last<1200)return 1;this.hits=this.hits.filter(t=>n-t<3600000);if(this.hits.filter(t=>n-t<60000).length>=15||this.hits.length>=100){this.until=n+600000;return 600}return 0},
- hit(){this.last=Date.now();this.hits.push(this.last)}};
+        <!-- About -->
+        <section class="about" id="tentang">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-label">Tentang</div>
+                    <h2>AI premium yang dibangun dari Indonesia.</h2>
+                    <p>Platform kecerdasan buatan yang dikembangkan sepenuhnya di Indonesia untuk dunia.</p>
+                </div>
 
-function md(src){
- const keep=[],hold=h=>'\u0000'+(keep.push(h)-1)+'\u0000';
- let t=esc(String(src||'').replace(/\u0000/g,'').replace(/\r\n?/g,'\n'));
- t=t.replace(/```(?:[^\n`]*\n)?([\s\S]*?)```/g,(_,c)=>hold('<pre><code>'+c.replace(/\n$/,'')+'</code></pre>'));
- t=t.replace(/`([^`\n]+)`/g,(_,c)=>hold('<code>'+c+'</code>'));
- const inl=s=>s.replace(/\*\*([^*\n]+?)\*\*/g,'<strong>$1</strong>').replace(/(^|[^*\w])\*([^*\s][^*\n]*?)\*(?![*\w])/g,'$1<em>$2</em>').replace(/\[([^\]\n]+)\]\((https?:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
- let out='',list='',para=[];
- const fp=()=>{if(para.length){out+='<p>'+inl(para.join('<br>'))+'</p>';para=[]}},fl=()=>{if(list){out+='</'+list+'>';list=''}};
- for(const ln of t.split('\n')){
-  let m;
-  if((m=ln.trim().match(/^\u0000(\d+)\u0000$/))&&keep[m[1]].startsWith('<pre')){fp();fl();out+=ln.trim()}
-  else if((m=ln.match(/^(#{1,4})\s+(.+)$/))){fp();fl();out+='<h'+m[1].length+'>'+inl(m[2])+'</h'+m[1].length+'>'}
-  else if(/^\s*([-*_])(\s*\1){2,}\s*$/.test(ln)){fp();fl();out+='<hr>'}
-  else if((m=ln.match(/^\s*([-*+]|\d+[.)])\s+(.+)$/))){fp();const tg=/\d/.test(m[1])?'ol':'ul';if(list!==tg){fl();out+='<'+tg+'>';list=tg}out+='<li>'+inl(m[2])+'</li>'}
-  else if((m=ln.match(/^&gt;\s?(.*)$/))){fp();fl();out+='<blockquote>'+inl(m[1])+'</blockquote>'}
-  else if(!ln.trim()){fp();fl()}
-  else{fl();para.push(ln)}
- }
- fp();fl();
- return out.replace(/\u0000(\d+)\u0000/g,(_,i)=>keep[i]);
-}
-const OK=new Set('P BR B STRONG I EM U S CODE PRE H1 H2 H3 H4 UL OL LI BLOCKQUOTE A HR SPAN DIV TABLE THEAD TBODY TR TH TD SMALL SUB SUP'.split(' '));
-const DROP=new Set('SCRIPT STYLE IFRAME OBJECT EMBED LINK META SVG MATH FORM INPUT BUTTON TEXTAREA SELECT'.split(' '));
-function clean(html){
- const doc=new DOMParser().parseFromString(html,'text/html');
- (function walk(n){
-  Array.from(n.childNodes).forEach(c=>{
-   if(c.nodeType===3){if(n.tagName!=='PRE'&&/^\s*\n\s*$/.test(c.nodeValue))c.remove();return}
-   if(c.nodeType!==1){c.remove();return}
-   const tn=c.tagName.toUpperCase();
-   if(DROP.has(tn)){c.remove();return}
-   walk(c);
-   if(!OK.has(tn)){c.replaceWith(...Array.from(c.childNodes));return}
-   Array.from(c.attributes).forEach(a=>{if(!(tn==='A'&&a.name==='href'&&/^https?:\/\//i.test(a.value)))c.removeAttribute(a.name)});
-   if(tn==='A'){c.target='_blank';c.rel='noopener noreferrer'}
-  });
- })(doc.body);
- return doc.body.innerHTML;
-}
-const HTML_RE=/<(p|br|h[1-4]|ul|ol|li|b|strong|i|em|u|code|pre|blockquote|div|span|a|table|tr|td|th|hr)(\s[^>]*)?\/?>/i;
-function render(t){t=String(t||'');const probe=t.replace(/```[\s\S]*?```/g,'').replace(/`[^`\n]*`/g,'');return HTML_RE.test(probe)?'<div class="raw">'+clean(t)+'</div>':md(t)}
+                <div class="about-grid">
+                    <div class="about-text reveal-left">
+                        <h3>Dibangun untuk performa dan keamanan terbaik.</h3>
+                        <p>
+                            GXR Prime Ai adalah platform kecerdasan buatan yang dikembangkan sepenuhnya di Indonesia. Kami menyediakan asisten AI yang cerdas, responsif, dan mudah digunakan oleh siapa saja tanpa biaya.
+                        </p>
+                        <p>
+                            Dibangun oleh dua pelajar berbakat dari Kabupaten Temanggung, Jawa Tengah, platform ini menggunakan teknologi Natural Language Processing (NLP) terdepan untuk memahami konteks percakapan dalam berbagai bahasa dan memberikan respons yang akurat serta bermanfaat.
+                        </p>
 
-function checkScroll(){const d=chat.scrollHeight-chat.scrollTop-chat.clientHeight;near=d<140;down.classList.toggle('show',d>140)}
-const toBottom=(smooth=true)=>requestAnimationFrame(()=>chat.scrollTo({top:chat.scrollHeight,behavior:smooth?'smooth':'auto'}));
+                        <div class="about-highlights stagger-grid">
+                            <div class="highlight-item">
+                                <div class="highlight-label">Performa</div>
+                                <div class="highlight-text">Respons cepat & akurat</div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-label">Keamanan</div>
+                                <div class="highlight-text">Sistem berlapis</div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-label">Akses</div>
+                                <div class="highlight-text">Gratis tanpa batas</div>
+                            </div>
+                            <div class="highlight-item">
+                                <div class="highlight-label">Konteks</div>
+                                <div class="highlight-text">Multi-bahasa</div>
+                            </div>
+                        </div>
+                    </div>
 
-function clearEmpty(){const e=chat.querySelector('.empty');if(e)e.remove()}
-function addUser(text,att){
- clearEmpty();
- const a=(att||[]).map(x=>x.src?'<img src="'+esc(x.src)+'" alt="Lampiran">':'<span class="fchip">'+esc(x.name)+'</span>').join('');
- const d=document.createElement('div');d.className='msg user';
- d.innerHTML='<div class="av">'+esc(initial(owner()))+'</div><div class="mb">'+(a?'<div class="atts">'+a+'</div>':'')+'<div class="ub">'+esc(text)+'</div><div class="mf"><span>'+now()+'</span></div></div>';
- chat.appendChild(d);toBottom();
-}
-function addAI(text,err){
- clearEmpty();
- const d=document.createElement('div');d.className='msg ai';
- d.innerHTML='<div class="av"><span>AI</span></div><div class="mb"><div class="ai-text'+(err?' err':'')+'">'+(err?esc(text):render(text))+'</div><div class="mf"><span>'+now()+'</span><button class="cp" type="button">Salin</button></div></div>';
- chat.appendChild(d);
- d.querySelector('.cp').addEventListener('click',e=>copy(d.querySelector('.ai-text').innerText,e.currentTarget));
- if(near){d.offsetHeight>chat.clientHeight?d.scrollIntoView({block:'start',behavior:'smooth'}):toBottom()}
- return d;
-}
-function addThinking(){
- clearEmpty();
- const d=document.createElement('div');d.className='msg ai';
- d.innerHTML='<div class="av"><span>AI</span></div><div class="mb"><div class="think"><span class="dots"><i></i><i></i><i></i></span><span class="tt">AI sedang berpikir...</span></div></div>';
- chat.appendChild(d);toBottom();return d;
-}
-async function copy(text,btn){
- try{await navigator.clipboard.writeText(text)}catch(e){const ta=document.createElement('textarea');ta.value=text;ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(_){}ta.remove()}
- btn.textContent='Tersalin';btn.classList.add('ok');setTimeout(()=>{btn.textContent='Salin';btn.classList.remove('ok')},1800);
-}
-function showEmpty(){
- chat.innerHTML='';
- const d=document.createElement('div');d.className='empty';
- d.innerHTML='<div class="logo"><div class="hex"></div><div class="hx"><span>GXR</span></div></div><h2>Mau tanya apa hari ini?</h2><p>GXR Prime Ai siap membantu Anda.</p><div class="ideas">'+IDEAS.map(i=>'<button type="button" class="idea">'+esc(i)+'</button>').join('')+'</div>';
- chat.appendChild(d);
- d.querySelectorAll('.idea').forEach((b,i)=>b.addEventListener('click',()=>{inp.value=IDEAS[i];autosize();send()}));
-}
+                    <div class="about-visual reveal">
+                        <div class="visual-card reveal-delay-1">
+                            <div class="visual-card-title">Multi-Mode AI</div>
+                            <div class="visual-card-desc">Empat mode berbeda disesuaikan dengan kebutuhan — dari kecepatan hingga kreativitas tanpa batas.</div>
+                        </div>
+                        <div class="visual-card reveal-delay-2">
+                            <div class="visual-card-title">Keamanan Terjamin</div>
+                            <div class="visual-card-desc">Sistem keamanan multi-layer melindungi setiap interaksi dengan enkripsi tingkat lanjut.</div>
+                        </div>
+                        <div class="visual-card reveal-delay-3">
+                            <div class="visual-card-title">Upload File & Gambar</div>
+                            <div class="visual-card-desc">Analisis visual dan dokumen otomatis dengan dukungan berbagai format file populer.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-const readURL=f=>new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=()=>rej(r.error);r.readAsDataURL(f)});
-const shrink=src=>new Promise(res=>{const im=new Image();im.onload=()=>{try{let w=im.naturalWidth,h=im.naturalHeight;const m=900;if(w>m||h>m){const k=m/Math.max(w,h);w=Math.round(w*k);h=Math.round(h*k)}const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,w,h);x.drawImage(im,0,0,w,h);res(c.toDataURL('image/jpeg',.72))}catch(e){res(src)}};im.onerror=()=>res(src);im.src=src});
-async function addFiles(list){
- if(busy||!list||!list.length)return;
- if(imgDay!==today()){imgUsed=0;imgDay=today()}
- let skip=0;
- for(const f of Array.from(list)){
-  if(IMGT.includes(f.type)){
-   if(f.size>8*1048576||imgs.length>=MAX_IMG_SEND||imgUsed+imgs.length>=MAX_IMG_DAY){skip++;continue}
-   try{imgs.push({base64:await shrink(await readURL(f)),fileName:f.name})}catch(e){skip++}
-  }else{
-   if(!EXT.includes(ext(f.name))||f.size>10*1048576||docs.length>=MAX_DOC_SEND){skip++;continue}
-   try{docs.push({base64:await readURL(f),fileName:f.name,type:f.type})}catch(e){skip++}
-  }
- }
- if(skip)toast(skip+' file dilewati. Cek tipe, ukuran, atau batas lampiran.');
- renderPrev();
-}
-function renderPrev(){
- const p=$('prev');p.innerHTML='';
- const items=[].concat(imgs.map((x,i)=>({k:'i',i,x})),docs.map((x,i)=>({k:'d',i,x})));
- items.forEach(o=>{
-  const d=document.createElement('div');d.className='pv';d.title=o.x.fileName;
-  if(o.k==='i'){const im=document.createElement('img');im.src=o.x.base64;im.alt=o.x.fileName;d.appendChild(im)}
-  else{const s=document.createElement('span');s.textContent=(ext(o.x.fileName)||'file').toUpperCase().slice(0,4);d.appendChild(s)}
-  const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Hapus lampiran');b.textContent='✕';
-  b.addEventListener('click',()=>{(o.k==='i'?imgs:docs).splice(o.i,1);renderPrev()});
-  d.appendChild(b);p.appendChild(d);
- });
- p.classList.toggle('has',items.length>0);
-}
-function loadImgUsage(){const d=store.get(K.img,null);imgUsed=d&&d.date===today()?(d.count||0):0;imgDay=today()}
-function saveImgUsage(){store.set(K.img,{date:today(),count:imgUsed})}
+        <!-- Features -->
+        <section class="features" id="fitur">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-label">Fitur</div>
+                    <h2>Semua yang Anda butuhkan dalam satu platform.</h2>
+                    <p>Dilengkapi dengan fitur lengkap untuk memberikan pengalaman AI terbaik.</p>
+                </div>
 
-async function askAI(prompt,media){
- stopped=false;ctrl=new AbortController();
- const to=setTimeout(()=>ctrl.abort(),45000);
- try{
-  const r=await fetch(WORKER,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},signal:ctrl.signal,body:JSON.stringify({message:prompt,mode,history:convo.slice(-8).map(m=>({role:m.role,content:m.content})),images:media?imgs.map(i=>({base64:i.base64,fileName:i.fileName})):[],files:media?docs.map(f=>({base64:f.base64,fileName:f.fileName,type:f.type})):[],timestamp:Date.now(),fingerprint:Sec.fp()})});
-  let data=null;try{data=await r.json()}catch(e){}
-  if(!r.ok)return{ok:false,text:(data&&data.reply)||'Server bermasalah ('+r.status+'). Coba lagi sebentar lagi.'};
-  if(!data||!data.success)return{ok:false,text:(data&&data.reply)||'Permintaan belum berhasil. Coba kirim ulang.'};
-  const reply=(data.reply||'').trim()||'Maaf, tidak ada respons.';
-  convo.push({role:'user',content:prompt},{role:'assistant',content:reply});
-  while(convo.length>MAX_HIST)convo.shift();
-  return{ok:true,text:reply};
- }catch(e){
-  if(e&&e.name==='AbortError')return{ok:false,text:stopped?'Permintaan dihentikan.':'Waktu permintaan habis. Coba kirim ulang.'};
-  return{ok:false,text:'Tidak bisa terhubung ke server. Periksa koneksi internet Anda lalu coba lagi.'};
- }finally{clearTimeout(to);ctrl=null}
-}
-function setBusy(b){
- busy=b;
- sendBtn.innerHTML=b?STOP:SEND;
- sendBtn.classList.toggle('stop',b);
- sendBtn.setAttribute('aria-label',b?'Hentikan':'Kirim');
- inp.placeholder = !navigator.onLine ? 'Offline — tidak bisa mengirim' : (b?'AI sedang menjawab...':'Ketik pesan...');
- $('att').disabled=b;
-}
-function hideWelcome(){const w=$('welcome');if(w.classList.contains('hidden'))return;w.classList.add('hidden');setTimeout(()=>{w.style.display='none'},450)}
-async function send(){
- if(busy)return;
- if(!navigator.onLine){toast('Tidak ada koneksi internet. Periksa jaringan Anda lalu coba lagi.');return}
- const raw=Sec.clean(inp.value).trim(),media=imgs.length>0||docs.length>0;
- if(!raw&&!media)return;
- const w=Sec.limited();if(w){toast('Terlalu banyak permintaan. Coba lagi dalam '+w+' detik.');return}
- Sec.hit();hideWelcome();
- const si=imgs.slice(),sd=docs.slice();
- inp.value='';autosize();setBusy(true);
- addUser(raw||'Analisis file terlampir...',si.map(i=>({src:i.base64})).concat(sd.map(d=>({name:d.fileName}))));
- const th=addThinking();
- let r;try{r=await askAI(raw||'Tolong analisis file yang saya kirimkan.',media)}catch(e){r={ok:false,text:'Terjadi kesalahan tak terduga. Coba kirim ulang.'}}
- th.remove();addAI(r.text,!r.ok);
- if(r.ok){if(si.length){imgUsed+=si.length;saveImgUsage()}imgs=[];docs=[];renderPrev();saveSession()}
- else if(!inp.value){inp.value=raw;autosize()}
- setBusy(false);if(!coarse)inp.focus();
-}
-function stop(){if(ctrl){stopped=true;ctrl.abort()}}
-function autosize(){inp.style.height='auto';inp.style.height=Math.min(inp.scrollHeight,130)+'px'}
+                <div class="features-grid stagger-grid">
+                    <article class="feature-card">
+                        <div class="feature-num">01</div>
+                        <h3>Multi-Mode AI</h3>
+                        <p>Empat mode AI yang dapat disesuaikan — Flash untuk kecepatan, Pro untuk analisis mendalam, Critical untuk berpikir kritis, dan Explorer untuk kreativitas.</p>
+                    </article>
 
-function setMode(m){if(mode===m)return;mode=m;chips.forEach(c=>{const a=c.dataset.mode===m;c.classList.toggle('active',a);c.setAttribute('aria-pressed',String(a))});}
-function setTheme(t,save){document.documentElement.dataset.theme=t;$('tm').innerHTML=t==='light'?MOON:SUN;const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==='light'?'#f6f4fc':'#09080f';if(save)store.set(K.theme,t)}
-function fit(){document.documentElement.style.setProperty('--app-h',(vv?vv.height:innerHeight)+'px');if(vv&&vv.offsetTop>0)scrollTo(0,0);if(near)toBottom(false)}
+                    <article class="feature-card">
+                        <div class="feature-num">02</div>
+                        <h3>Analisis Gambar</h3>
+                        <p>Upload gambar untuk analisis visual otomatis. Mendukung foto, screenshot, diagram, dan berbagai jenis gambar lainnya.</p>
+                    </article>
 
-function saveSession(){
- if(!convo.length)return;
- const first=(convo.find(m=>m.role==='user')||{}).content||'Obrolan';
- const s={id:chatId||uid(),title:first.slice(0,40),mode,preview:(convo[convo.length-1].content||'').replace(/\s+/g,' ').slice(0,80),date:new Date().toISOString(),messages:convo.slice(-20).map(m=>({role:m.role,content:m.content})),messageCount:convo.length,userEmail:owner()};
- const i=sessions.findIndex(x=>x.id===s.id);if(i>-1)sessions.splice(i,1);
- sessions.unshift(s);chatId=s.id;store.set(K.sess,sessions.slice(0,40));renderHistory();
-}
-function loadSession(id){
- const s=sessions.find(x=>x.id===id);if(!s)return;
- convo=s.messages.map(m=>({role:m.role,content:m.content}));chatId=s.id;if(s.mode)setMode(s.mode);
- chat.innerHTML='';convo.forEach(m=>m.role==='user'?addUser(m.content):addAI(m.content));
- toBottom(false);closeHistory();hideWelcome();renderHistory();
-}
-function delSession(id){if(!confirm('Hapus obrolan ini?'))return;sessions=sessions.filter(s=>s.id!==id);store.set(K.sess,sessions);if(chatId===id)newChat(false);renderHistory()}
-function clearAll(){if(!sessions.some(mine)||!confirm('Hapus semua riwayat obrolan Anda?'))return;sessions=sessions.filter(s=>!mine(s));store.set(K.sess,sessions);newChat(false);renderHistory()}
-function newChat(save=true){if(save&&convo.length)saveSession();convo=[];chatId=null;imgs=[];docs=[];renderPrev();showEmpty();renderHistory();if(!coarse)inp.focus()}
-function fmtDate(d){const t=new Date(d);return isNaN(t)?'':t.toLocaleDateString('id-ID',{day:'numeric',month:'short'})}
-function renderHistory(){
- const l=$('hList'),list=sessions.filter(mine);
- if(!list.length){l.innerHTML='<div class="none">Belum ada riwayat</div>';return}
- l.innerHTML=list.map(s=>'<div class="hi'+(s.id===chatId?' active':'')+'" data-id="'+esc(s.id)+'" tabindex="0" role="button"><div class="ht">'+esc(s.title)+'</div><div class="hv">'+esc(s.preview||'...')+'</div><div class="hm"><span>'+esc(s.mode||'flash')+' · '+esc(fmtDate(s.date))+'</span><button type="button" class="del" data-id="'+esc(s.id)+'">Hapus</button></div></div>').join('');
-}
-function renderUser(){
- const b=$('hUser');
- if(user){
-  b.innerHTML='<div class="ui"><div class="ua">'+esc(initial(user.email))+'</div><div class="ue">'+esc(user.email)+'</div><button type="button" class="out" id="out">Keluar</button></div>';
-  $('out').addEventListener('click',()=>{saveSession();user=null;store.del(K.user);newChat(false);renderUser();toast('Anda telah keluar.',true)});
- }else{
-  b.innerHTML='<button type="button" class="b1" id="inb">Masuk / Daftar</button>';
-  $('inb').addEventListener('click',()=>{closeHistory();showAuth('login')});
- }
-}
-function openHistory(){if(convo.length)saveSession();$('side').classList.add('open');$('hOver').classList.add('show');renderUser();renderHistory()}
-function closeHistory(){$('side').classList.remove('open');$('hOver').classList.remove('show')}
+                    <article class="feature-card">
+                        <div class="feature-num">03</div>
+                        <h3>Pemrosesan File</h3>
+                        <p>Upload dokumen, kode program, atau file teks untuk diproses secara otomatis. Mendukung berbagai format file populer.</p>
+                    </article>
 
-async function hash(p,s){try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s+':'+p));return Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,'0')).join('')}catch(e){return 'p:'+btoa(Array.from(new TextEncoder().encode(s+':'+p),c=>String.fromCharCode(c)).join(''))}}
-function msg(t,ok){const m=$('aMsg');m.textContent=t||'';m.className='amsg'+(t?(ok?' ok':' bad'):'')}
-function showAuth(m){
- authMode=m||'login';const reg=authMode==='register';
- $('authTitle').textContent=reg?'Daftar':'Masuk';$('authSub').textContent=reg?'Buat akun GXR Prime Ai baru':'Masuk ke akun GXR Prime Ai Anda';$('aSubmit').textContent=reg?'Daftar':'Masuk';
- $('tabL').classList.toggle('active',!reg);$('tabR').classList.toggle('active',reg);
- $('aPass2').hidden=!reg;$('aPass').autocomplete=reg?'(x.email).toLowerCase()===email);let ok=false;
-  if(u){if(u.hash)ok=(await hash(pw,u.salt))===u.hash;else if(u.password===pw){ok=true;u.salt=uid();u.hash=await hash(pw,u.salt);delete u.password;store.set(K.users,users)}}
-  if(!ok)return msg('Email atau password salah.');
-  user={email:u.email};store.set(K.user,user);hideAuth();hideWelcome();renderUser();renderHistory();toast('Berhasil masuk sebagai '+u.email,true);
- }
-}
-async function resetPw(){
- const email=$('rEmail').value.trim().toLowerCase();
- if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))return msg('Masukkan email yang valid.');
- const users=store.get(K.users,[]),u=users.find(x=>String(x.email).toLowerCase()===email);
- if(!u)return msg('Email tidak terdaftar.');
- const np='GXR'+Array.from(crypto.getRandomValues(new Uint8Array(6)),b=>'abcdefghjkmnpqrstuvwxyz23456789'[b%31]).join('')+'!';
- u.salt=uid();u.hash=await hash(np,u.salt);delete u.password;store.set(K.users,users);
- $('aEmail').value=email;$('aPass').value=np;$('rBox').classList.remove('show');msg('Password baru: '+np,true);
-}
+                    <article class="feature-card">
+                        <div class="feature-num">04</div>
+                        <h3>Riwayat Obrolan</h3>
+                        <p>Semua percakapan tersimpan rapi dan dapat diakses kembali kapan saja. Tidak ada informasi penting yang hilang.</p>
+                    </article>
 
-/* ===== OFFLINE SUPPORT ===== */
-function updateOnlineStatus(){
-  const on = navigator.onLine;
-  const d = document.querySelector('.dot');
-  if(d) d.classList.toggle('offline', !on);
-  if(!busy) inp.placeholder = on ? 'Ketik pesan...' : 'Offline — tidak bisa mengirim';
-}
-window.addEventListener('online', ()=>{ updateOnlineStatus(); toast('Koneksi kembali online.', true); });
-window.addEventListener('offline', ()=>{ updateOnlineStatus(); toast('Anda offline. Riwayat tetap bisa dilihat, tapi AI tidak tersedia.'); });
+                    <article class="feature-card">
+                        <div class="feature-num">05</div>
+                        <h3>Tema Gelap & Terang</h3>
+                        <p>Antarmuka yang dapat disesuaikan dengan preferensi visual Anda. Nyaman digunakan dalam kondisi pencahayaan apapun.</p>
+                    </article>
 
-function wire(){
- sendBtn.addEventListener('click',()=>busy?stop():send());
- inp.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing&&!coarse){e.preventDefault();if(!busy)send()}});
- inp.addEventListener('input',autosize);
- $('att').addEventListener('click',()=>{if(!busy)fi.click()});
- fi.accept=IMGT.join(',')+','+EXT.map(x=>'.'+x).join(',');
- fi.addEventListener('change',()=>{const fs=Array.from(fi.files);fi.value='';addFiles(fs)});
- document.addEventListener('paste',e=>{const fs=Array.from((e.clipboardData&&e.clipboardData.files)||[]);if(fs.length){e.preventDefault();addFiles(fs)}});
- chips.forEach(c=>c.addEventListener('click',()=>setMode(c.dataset.mode)));
+                    <article class="feature-card">
+                        <div class="feature-num">06</div>
+                        <h3>Keamanan Berlapis</h3>
+                        <p>Sistem keamanan multi-layer dengan filter konten otomatis, proteksi data, dan enkripsi end-to-end.</p>
+                    </article>
 
- $('guestBtn').addEventListener('click',()=>{
-   history.replaceState(null,'','?action=guest');
-   hideWelcome();
-   if(!coarse) setTimeout(()=>inp.focus(),300);
- });
- $('loginBtn').addEventListener('click',()=>{
-   history.replaceState(null,'','?action=login');
-   showAuth('login');
- });
+                    <article class="feature-card">
+                        <div class="feature-num">07</div>
+                        <h3>Performa Tinggi</h3>
+                        <p>Ditenagai infrastruktur berperforma tinggi dengan respons dalam hitungan milidetik tanpa waktu tunggu.</p>
+                    </article>
 
- $('nc').addEventListener('click',()=>{newChat();toast('Obrolan baru dimulai',true)});
- $('tm').addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='light'?'dark':'light',true));
- $('ab').addEventListener('click',()=>$('about').classList.add('show'));
- $('aboutClose').addEventListener('click',()=>$('about').classList.remove('show'));
- $('about').addEventListener('click',e=>{if(e.target===$('about'))$('about').classList.remove('show')});
- $('hb').addEventListener('click',openHistory);
- $('hClose').addEventListener('click',closeHistory);
- $('hOver').addEventListener('click',closeHistory);
- $('hNew').addEventListener('click',()=>{newChat();closeHistory()});
- $('hClear').addEventListener('click',clearAll);
- $('hList').addEventListener('click',e=>{const d=e.target.closest('.del');if(d){e.stopPropagation();delSession(d.dataset.id);return}const it=e.target.closest('.hi');if(it)loadSession(it.dataset.id)});
- $('hList').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.classList.contains('hi'))loadSession(e.target.dataset.id)});
- $('tabL').addEventListener('click',()=>showAuth('login'));
- $('tabR').addEventListener('click',()=>{
-   history.replaceState(null,'','?action=signin');
-   showAuth('register');
- });
- $('authForm').addEventListener('submit',submitAuth);
- $('forgot').addEventListener('click',()=>{$('rBox').classList.toggle('show');$('rEmail').value=$('aEmail').value});
- $('rBtn').addEventListener('click',resetPw);
- $('authClose').addEventListener('click',hideAuth);
- $('auth').addEventListener('click',e=>{if(e.target===$('auth'))hideAuth()});
- down.addEventListener('click',()=>toBottom());
- chat.addEventListener('scroll',()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(checkScroll)},{passive:true});
- document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if($('auth').classList.contains('show'))hideAuth();else if($('about').classList.contains('show'))$('about').classList.remove('show');else if($('side').classList.contains('open'))closeHistory()});
- addEventListener('resize',fit);
- if(vv){vv.addEventListener('resize',fit);vv.addEventListener('scroll',fit)}
+                    <article class="feature-card">
+                        <div class="feature-num">08</div>
+                        <h3>Dukungan Multi-Bahasa</h3>
+                        <p>Memahami dan merespons dalam bahasa Indonesia, Inggris, dan berbagai bahasa lainnya dengan akurasi tinggi.</p>
+                    </article>
 
- updateOnlineStatus();
-}
+                    <article class="feature-card">
+                        <div class="feature-num">09</div>
+                        <h3>Responsif Semua Device</h3>
+                        <p>Pengalaman konsisten dan optimal di smartphone, tablet, laptop, maupun desktop dengan nyaman.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-function init(){
- const s=store.get(K.sess,[]);sessions=Array.isArray(s)?s:[];
- loadImgUsage();
- const u=store.get(K.user,null);user=u&&u.email&&!u.isGuest&&u.email!=='guest@tamu'?{email:u.email}:null;
- setTheme(store.get(K.theme,null)||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'));
- sendBtn.innerHTML=SEND;
- wire();fit();showEmpty();renderUser();renderHistory();
+        <!-- Modes -->
+        <section class="modes" id="mode">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-label">Mode AI</div>
+                    <h2>Empat mode untuk setiap kebutuhan.</h2>
+                    <p>Pilih mode yang paling sesuai dengan tugas yang sedang Anda kerjakan.</p>
+                </div>
 
- const action = new URLSearchParams(location.search).get('action');
+                <div class="modes-grid stagger-grid">
+                    <article class="mode-card">
+                        <div class="mode-name">Flash</div>
+                        <div class="mode-subtitle">Mode Cepat</div>
+                        <p>Respons instan untuk pertanyaan sederhana dan tugas ringan. Ideal untuk jawaban cepat dan terjemahan.</p>
+                    </article>
 
- if (action === 'guest') {
-   hideWelcome();
-   if(!coarse) setTimeout(()=>inp.focus(), 300);
- } else if (action === 'login') {
-   hideWelcome();
-   setTimeout(()=>showAuth('login'), 300);
- } else if (action === 'signin') {
-   hideWelcome();
-   setTimeout(()=>showAuth('register'), 300);
- } else if (user) {
-   const w=$('welcome');
-   w.style.display='none';
-   w.classList.add('hidden');
-   setTimeout(()=>toast('Selamat datang kembali, '+user.email,true),2000);
- }
-}
-init();
-})();
-</script>
+                    <article class="mode-card">
+                        <div class="mode-name">Pro</div>
+                        <div class="mode-subtitle">Mode Profesional</div>
+                        <p>Analisis mendalam dan respons komprehensif. Cocok untuk penulisan, coding, dan riset.</p>
+                    </article>
+
+                    <article class="mode-card">
+                        <div class="mode-name">Critical</div>
+                        <div class="mode-subtitle">Mode Kritis</div>
+                        <p>Berpikir kritis dan analitis untuk evaluasi mendalam. Sempurna untuk debugging dan analisis data.</p>
+                    </article>
+
+                    <article class="mode-card">
+                        <div class="mode-name">Explorer</div>
+                        <div class="mode-subtitle">Mode Jelajah</div>
+                        <p>Kreativitas tanpa batas untuk brainstorming. Ideal untuk konten kreatif dan eksplorasi ide.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Developers -->
+        <section class="developers" id="pengembang">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-label">Pengembang</div>
+                    <h2>Dibangun oleh developer muda Indonesia.</h2>
+                    <p>Dua pelajar berbakat dari Temanggung yang membuktikan inovasi AI dapat lahir dari Indonesia.</p>
+                </div>
+
+                <div class="dev-grid stagger-grid">
+                    <article class="dev-card" itemscope itemtype="https://schema.org/Person">
+                        <div class="dev-header">
+                            <div class="dev-avatar">
+                                <img src="https://i.supaimg.com/a3ae0df3-e811-4431-9ebd-7da3eb10d395/e5010adb-31a2-4ad5-a679-9bdd4969203e.jpg" alt="M Giska Ramadhan" loading="lazy" itemprop="image">
+                            </div>
+                            <div class="dev-info">
+                                <h3 itemprop="name">M Giska Ramadhan</h3>
+                                <div class="dev-role" itemprop="jobTitle">Co-Founder & AI Engineer</div>
+                            </div>
+                        </div>
+                        <p class="dev-school" itemprop="affiliation">Kelas XII-1 IPA Murni · SMA N 1 Parakan, Temanggung</p>
+                        <div class="dev-skills">
+                            <span class="dev-skill">AI Engineering</span>
+                            <span class="dev-skill">Machine Learning</span>
+                            <span class="dev-skill">Prompt Engineering</span>
+                            <span class="dev-skill">NLP</span>
+                        </div>
+                    </article>
+
+                    <article class="dev-card" itemscope itemtype="https://schema.org/Person">
+                        <div class="dev-header">
+                            <div class="dev-avatar">
+                                <img src="https://i.supaimg.com/a3ae0df3-e811-4431-9ebd-7da3eb10d395/008946ce-aa87-48d1-95a9-62fe636fb714.png" alt="Rizki Dimas O" loading="lazy" itemprop="image">
+                            </div>
+                            <div class="dev-info">
+                                <h3 itemprop="name">Rizki Dimas O</h3>
+                                <div class="dev-role" itemprop="jobTitle">Co-Founder & Fullstack Developer</div>
+                            </div>
+                        </div>
+                        <p class="dev-school" itemprop="affiliation">Siswa SMK Negeri 1 Temanggung, Jawa Tengah</p>
+                        <div class="dev-skills">
+                            <span class="dev-skill">Frontend</span>
+                            <span class="dev-skill">Backend</span>
+                            <span class="dev-skill">UI/UX Design</span>
+                            <span class="dev-skill">Security</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEO Content -->
+        <section class="seo-section" id="seo-content">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-label">Informasi Lengkap</div>
+                    <h2>Panduan lengkap GXR Prime Ai.</h2>
+                    <p>Informasi komprehensif seputar platform AI premium buatan Indonesia.</p>
+                </div>
+
+                <div class="seo-grid">
+                    <div class="seo-block reveal-left">
+                        <h3>Tentang Platform</h3>
+                        <p>
+                            GXR Prime Ai (juga dikenal sebagai GXR Prime, GXR AI, atau GXR Prime V7 Provus 4) adalah platform asisten kecerdasan buatan premium yang dikembangkan 100% di Indonesia. Platform ini dirancang untuk memberikan pengalaman interaksi AI terbaik bagi pengguna Indonesia maupun internasional, dengan dukungan multi-bahasa dan antarmuka yang modern.
+                        </p>
+                        <p style="margin-top: 10px;">
+                            Menggunakan teknologi Natural Language Processing (NLP) dan Deep Learning terkini untuk memahami dan merespons pertanyaan pengguna secara akurat, kontekstual, dan bermanfaat.
+                        </p>
+                    </div>
+
+                    <div class="seo-block reveal">
+                        <h3>Keunggulan Utama</h3>
+                        <ul class="stagger-grid">
+                            <li>Multi-Mode AI dengan 4 mode berbeda</li>
+                            <li>100% gratis tanpa biaya berlangganan</li>
+                            <li>Sistem keamanan multi-layer</li>
+                            <li>Dukungan unggah gambar dan file</li>
+                            <li>Riwayat obrolan tersimpan otomatis</li>
+                            <li>Tema gelap dan terang</li>
+                            <li>Infrastruktur berperforma tinggi</li>
+                            <li>Dikembangkan oleh talenta muda Indonesia</li>
+                        </ul>
+                    </div>
+
+                    <div class="seo-block reveal-left">
+                        <h3>Tim Pengembang</h3>
+                        <p style="margin-bottom: 10px;">
+                            GXR Prime Ai dikembangkan oleh dua pelajar berbakat asal Kabupaten Temanggung, Jawa Tengah. M Giska Ramadhan berperan sebagai Co-Founder dan AI Engineer yang bertanggung jawab atas arsitektur AI, pengembangan model machine learning, dan prompt engineering.
+                        </p>
+                        <p>
+                            Rizki Dimas O berperan sebagai Co-Founder dan Fullstack Developer yang menangani pengembangan frontend, backend, UI/UX design, dan sistem keamanan. Kolaborasi keduanya menghasilkan platform AI yang canggih dan ramah pengguna.
+                        </p>
+                    </div>
+
+                    <div class="seo-block reveal">
+                        <h3>Kata Kunci Terkait</h3>
+                        <p style="margin-bottom: 12px;">Daftar kata kunci yang terkait dengan GXR Prime Ai:</p>
+                        <div class="keyword-cloud stagger-grid">
+                            <span class="keyword-tag">GXR Prime Ai</span>
+                            <span class="keyword-tag">AI Indonesia</span>
+                            <span class="keyword-tag">Asisten AI Gratis</span>
+                            <span class="keyword-tag">Chatbot AI</span>
+                            <span class="keyword-tag">Kecerdasan Buatan</span>
+                            <span class="keyword-tag">Multi-Mode AI</span>
+                            <span class="keyword-tag">Flash AI</span>
+                            <span class="keyword-tag">Pro AI</span>
+                            <span class="keyword-tag">Critical AI</span>
+                            <span class="keyword-tag">Explorer AI</span>
+                            <span class="keyword-tag">AI Pelajar</span>
+                            <span class="keyword-tag">AI Developer</span>
+                            <span class="keyword-tag">M Giska Ramadhan</span>
+                            <span class="keyword-tag">Rizki Dimas O</span>
+                            <span class="keyword-tag">AI Temanggung</span>
+                            <span class="keyword-tag">NLP Indonesia</span>
+                            <span class="keyword-tag">Machine Learning</span>
+                            <span class="keyword-tag">Deep Learning</span>
+                            <span class="keyword-tag">AI Upload Gambar</span>
+                            <span class="keyword-tag">AI Upload File</span>
+                            <span class="keyword-tag">Keamanan Berlapis</span>
+                            <span class="keyword-tag">GXR Prime V7</span>
+                            <span class="keyword-tag">Provus 4</span>
+                            <span class="keyword-tag">Startup AI</span>
+                            <span class="keyword-tag">Teknologi AI</span>
+                            <span class="keyword-tag">AI Engineer Muda</span>
+                            <span class="keyword-tag">Fullstack Developer</span>
+                            <span class="keyword-tag">AI Multi-Bahasa</span>
+                            <span class="keyword-tag">Artificial Intelligence</span>
+                            <span class="keyword-tag">AI Gratis</span>
+                            <span class="keyword-tag">Platform AI Terbaik</span>
+                            <span class="keyword-tag">Inovasi AI Pelajar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq" id="faq">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="section-label">FAQ</div>
+                    <h2>Pertanyaan yang sering diajukan.</h2>
+                    <p>Temukan jawaban atas pertanyaan umum seputar GXR Prime Ai.</p>
+                </div>
+
+                <div class="faq-container">
+                    <div class="faq-item reveal" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                        <div class="faq-question" onclick="toggleFaq(this)" itemprop="name">
+                            <span>Siapa pencipta GXR Prime Ai?</span>
+                            <div class="faq-toggle">+</div>
+                        </div>
+                        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">GXR Prime Ai dikembangkan oleh dua pelajar berbakat dari Kabupaten Temanggung, Jawa Tengah: M Giska Ramadhan (Co-Founder & AI Engineer, siswa SMA N 1 Parakan) dan Rizki Dimas O (Co-Founder & Fullstack Developer, siswa SMK Negeri 1 Temanggung).</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                        <div class="faq-question" onclick="toggleFaq(this)" itemprop="name">
+                            <span>Apakah GXR Prime Ai gratis?</span>
+                            <div class="faq-toggle">+</div>
+                        </div>
+                        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">Ya, GXR Prime Ai 100% gratis digunakan. Tidak ada biaya berlangganan, tidak ada batasan penggunaan, dan tidak ada fitur berbayar.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                        <div class="faq-question" onclick="toggleFaq(this)" itemprop="name">
+                            <span>Apa saja mode AI yang tersedia?</span>
+                            <div class="faq-toggle">+</div>
+                        </div>
+                        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">GXR Prime Ai memiliki 4 mode AI: Flash (respons cepat), Pro (analisis mendalam), Critical (berpikir kritis), dan Explorer (kreativitas tanpa batas).</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                        <div class="faq-question" onclick="toggleFaq(this)" itemprop="name">
+                            <span>Apakah bisa menganalisis gambar dan file?</span>
+                            <div class="faq-toggle">+</div>
+                        </div>
+                        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">Ya. GXR Prime Ai mendukung fitur unggah gambar untuk analisis visual (AI Vision) dan unggah file untuk pemrosesan dokumen secara otomatis.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                        <div class="faq-question" onclick="toggleFaq(this)" itemprop="name">
+                            <span>Bagaimana sistem keamanannya?</span>
+                            <div class="faq-toggle">+</div>
+                        </div>
+                        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">GXR Prime Ai menggunakan sistem keamanan berlapis yang mencakup filter konten otomatis, proteksi data pengguna, enkripsi komunikasi, dan monitoring keamanan real-time.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                        <div class="faq-question" onclick="toggleFaq(this)" itemprop="name">
+                            <span>Dari mana GXR Prime Ai berasal?</span>
+                            <div class="faq-toggle">+</div>
+                        </div>
+                        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">GXR Prime Ai berasal dari Kabupaten Temanggung, Jawa Tengah, Indonesia. Platform ini dikembangkan sepenuhnya oleh talenta lokal Indonesia.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                        <div class="faq-question" onclick="toggleFaq(this)" itemprop="name">
+                            <span>Apakah riwayat obrolan tersimpan?</span>
+                            <div class="faq-toggle">+</div>
+                        </div>
+                        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">Ya, semua riwayat obrolan tersimpan secara otomatis dan dapat diakses kembali kapan saja. Anda juga dapat membuat obrolan baru atau menghapus seluruh riwayat.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal" itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+                        <div class="faq-question" onclick="toggleFaq(this)" itemprop="name">
+                            <span>Apa versi terbaru GXR Prime Ai?</span>
+                            <div class="faq-toggle">+</div>
+                        </div>
+                        <div class="faq-answer" itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer">
+                            <p itemprop="text">Versi terbaru adalah V7 Provus 4 yang menghadirkan peningkatan signifikan dalam kecepatan respons, akurasi jawaban, keamanan, dan pengalaman pengguna.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta" id="mulai">
+            <div class="container">
+                <div class="cta-card reveal-scale">
+                    <h2>Siap mencoba GXR Prime Ai?</h2>
+                    <p>Rasakan pengalaman menggunakan AI premium buatan Indonesia. Gratis, cepat, cerdas, dan aman.</p>
+                    <div class="cta-buttons">
+                        <a href="#" class="btn btn-primary">
+                            Mulai Chat Sekarang
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </a>
+                        <a href="#" class="btn btn-secondary">Baca Dokumentasi</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer role="contentinfo">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand reveal">
+                        <a href="#" class="logo">
+                            <div class="logo-mark">G</div>
+                            <span>GXR Prime Ai</span>
+                        </a>
+                        <p>Asisten AI premium gratis buatan Indonesia. Dikembangkan oleh M Giska Ramadhan & Rizki Dimas O dari Temanggung, Jawa Tengah.</p>
+                    </div>
+                    <div class="footer-col reveal reveal-delay-1">
+                        <h4>Navigasi</h4>
+                        <a href="#beranda">Beranda</a>
+                        <a href="#tentang">Tentang</a>
+                        <a href="#fitur">Fitur</a>
+                        <a href="#mode">Mode AI</a>
+                        <a href="#pengembang">Pengembang</a>
+                        <a href="#faq">FAQ</a>
+                    </div>
+                    <div class="footer-col reveal reveal-delay-2">
+                        <h4>Fitur</h4>
+                        <a href="#fitur">Multi-Mode AI</a>
+                        <a href="#fitur">Upload Gambar</a>
+                        <a href="#fitur">Upload File</a>
+                        <a href="#fitur">Riwayat Obrolan</a>
+                        <a href="#fitur">Mode Gelap/Terang</a>
+                        <a href="#fitur">Keamanan Berlapis</a>
+                    </div>
+                    <div class="footer-col reveal reveal-delay-3">
+                        <h4>Mode AI</h4>
+                        <a href="#mode">Flash</a>
+                        <a href="#mode">Pro</a>
+                        <a href="#mode">Critical</a>
+                        <a href="#mode">Explorer</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>© 2026 GXR Prime Ai. Dikembangkan oleh M Giska Ramadhan & Rizki Dimas O.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privasi</a>
+                        <a href="#">Ketentuan</a>
+                        <a href="#">Kontak</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        // Elements
+        const sidebar = document.getElementById('sidebar');
+        const sidebarToggle = document.getElementById('sidebarToggle');
+        const sidebarHideBtn = document.getElementById('sidebarHideBtn');
+        const main = document.getElementById('main');
+        const mobileOverlay = document.getElementById('mobileOverlay');
+        const themeToggle = document.getElementById('themeToggle');
+
+        let isMobile = window.innerWidth <= 768;
+        let isSidebarHidden = false;
+        let lastScrollY = 0;
+        let scrollThreshold = 80;
+        let scrollTicking = false;
+        let userManuallyHidden = false;
+
+        // Handle window resize
+        window.addEventListener('resize', () => {
+            isMobile = window.innerWidth <= 768;
+            if (!isMobile) {
+                mobileOverlay.classList.remove('open');
+                sidebar.classList.remove('mobile-open');
+                if (userManuallyHidden || isSidebarHidden) {
+                    sidebar.classList.add('hidden');
+                    main.classList.add('expanded');
+                    sidebarToggle.classList.add('visible');
+                } else {
+                    sidebar.classList.remove('hidden');
+                    main.classList.remove('expanded');
+                    sidebarToggle.classList.remove('visible');
+                }
+            }
+        });
+
+        // Sidebar hide button (manual hide)
+        sidebarHideBtn.addEventListener('click', () => {
+            if (isMobile) {
+                sidebar.classList.remove('mobile-open');
+                mobileOverlay.classList.remove('open');
+            } else {
+                userManuallyHidden = true;
+                isSidebarHidden = true;
+                sidebar.classList.add('hidden');
+                main.classList.add('expanded');
+                sidebarToggle.classList.add('visible');
+            }
+        });
+
+        // Sidebar toggle button (show)
+        sidebarToggle.addEventListener('click', () => {
+            if (isMobile) {
+                sidebar.classList.add('mobile-open');
+                mobileOverlay.classList.add('open');
+            } else {
+                userManuallyHidden = false;
+                isSidebarHidden = false;
+                sidebar.classList.remove('hidden');
+                main.classList.remove('expanded');
+                sidebarToggle.classList.remove('visible');
+            }
+        });
+
+        // Mobile overlay close
+        mobileOverlay.addEventListener('click', () => {
+            sidebar.classList.remove('mobile-open');
+            mobileOverlay.classList.remove('open');
+        });
+
+        // Auto-hide sidebar on scroll (desktop only)
+        function handleScroll() {
+            if (isMobile) {
+                scrollTicking = false;
+                return;
+            }
+
+            const currentScrollY = window.scrollY;
+
+            // If user manually hid it, don't auto-show on scroll
+            if (userManuallyHidden) {
+                lastScrollY = currentScrollY;
+                scrollTicking = false;
+                return;
+            }
+
+            // Hide sidebar when scrolling down past threshold
+            if (currentScrollY > scrollThreshold && currentScrollY > lastScrollY && !isSidebarHidden) {
+                isSidebarHidden = true;
+                sidebar.classList.add('hidden');
+                main.classList.add('expanded');
+                sidebarToggle.classList.add('visible');
+            } 
+            // Show sidebar when scrolling back to top
+            else if (currentScrollY <= 20 && isSidebarHidden) {
+                isSidebarHidden = false;
+                sidebar.classList.remove('hidden');
+                main.classList.remove('expanded');
+                sidebarToggle.classList.remove('visible');
+            }
+
+            lastScrollY = currentScrollY;
+            scrollTicking = false;
+        }
+
+        window.addEventListener('scroll', () => {
+            if (!scrollTicking) {
+                requestAnimationFrame(handleScroll);
+                scrollTicking = true;
+            }
+        }, { passive: true });
+
+        // Close sidebar on nav link click (mobile)
+        document.querySelectorAll('.sidebar-nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (isMobile) {
+                    sidebar.classList.remove('mobile-open');
+                    mobileOverlay.classList.remove('open');
+                }
+            });
+        });
+
+        // Theme Toggle
+        let isDark = true;
+
+        const moonIcon = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+        const sunIcon = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>';
+
+        themeToggle.addEventListener('click', () => {
+            isDark = !isDark;
+            document.body.setAttribute('data-theme', isDark ? 'dark' : 'light');
+            themeToggle.innerHTML = isDark ? moonIcon : sunIcon;
+        });
+
+        // Active nav link on scroll
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section[id], header[id]');
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                if (window.scrollY >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+            document.querySelectorAll('.sidebar-nav a').forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Reveal on scroll - multiple animation types
+        const revealTypes = [
+            { selector: '.reveal', class: 'visible' },
+            { selector: '.reveal-scale', class: 'visible' },
+            { selector: '.reveal-left', class: 'visible' },
+            { selector: '.stagger-grid', class: 'visible' }
+        ];
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { 
+            threshold: 0.1, 
+            rootMargin: '0px 0px -60px 0px'
+        });
+
+        revealTypes.forEach(type => {
+            document.querySelectorAll(type.selector).forEach(el => {
+                revealObserver.observe(el);
+            });
+        });
+
+        // FAQ Toggle
+        function toggleFaq(element) {
+            const faqItem = element.parentElement;
+            const isActive = faqItem.classList.contains('active');
+            document.querySelectorAll('.faq-item').forEach(item => item.classList.remove('active'));
+            if (!isActive) faqItem.classList.add('active');
+        }
+
+        // Initial state: sidebar visible at top
+        if (!isMobile) {
+            sidebar.classList.remove('hidden');
+            main.classList.remove('expanded');
+            sidebarToggle.classList.remove('visible');
+        }
+    </script>
 </body>
 </html>
